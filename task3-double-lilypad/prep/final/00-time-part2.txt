@@ -1,0 +1,8 @@
+start 08:22:40
+run1 rc=0
+run2 rc=0
+run3 rc=0
+run4 rc=0
+run5 rc=0
+mutcheck rc=0
+end 08:33:41

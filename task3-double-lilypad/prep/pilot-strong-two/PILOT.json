@@ -1,0 +1,26 @@
+{
+ "rc": 0,
+ "pilot_every": 100,
+ "wall_s": 22.3,
+ "level_building_s": 10.1,
+ "terminals_total": 8759828,
+ "terminals_sampled": 87599,
+ "seconds_per_terminal": 0.0001398492984490631,
+ "projected_full_run_s": 1235.0,
+ "projected_full_run_min": 20.6,
+ "projected_with_slices_min": 21.4,
+ "peak_ram_gib": 1.46,
+ "status": "STATUS 60bit_multi_target PARTIAL_NO_CLAIM (at most 9 helpers, i.e. at most 16 instructions) seconds=22.2042",
+ "solver_args": [
+  "--nh",
+  "9",
+  "--dd",
+  "6",
+  "--prune",
+  "strong",
+  "--require-strong",
+  "--two-helper",
+  "--threads",
+  "6"
+ ]
+}

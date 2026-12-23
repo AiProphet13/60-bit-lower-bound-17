@@ -1,0 +1,407 @@
+instances=400 agree=400 disagree=0
+oracle verdicts: HIT=277 EXCLUDED=123 other=0
+planted-kind=200 random-kind=200
+output order matches input order: True
+oracle wall=0.11s naive wall=0.02s
+RESULT: PASS (100 percent agreement)
+
+P000 oracle=HIT naive=HIT OK | P000 55 2 2 3 3 5 2 6 40
+R001 oracle=EXCLUDED naive=EXCLUDED OK | R001 41 0 2 3 2 7 4 6 35
+P002 oracle=HIT naive=HIT OK | P002 51 2 2 3 3 4 9 12 13
+R003 oracle=EXCLUDED naive=EXCLUDED OK | R003 47 1 2 3 3 5 9 34 44
+P004 oracle=HIT naive=HIT OK | P004 24 2 2 2 3 5 8 9
+R005 oracle=HIT naive=HIT OK | R005 38 2 2 3 2 7 3 5 9
+P006 oracle=HIT naive=HIT OK | P006 57 2 2 2 3 5 6 27
+R007 oracle=EXCLUDED naive=EXCLUDED OK | R007 55 0 2 2 1 2 13 28
+P008 oracle=HIT naive=HIT OK | P008 38 1 2 3 5 7 2 12 19
+R009 oracle=HIT naive=HIT OK | R009 23 1 2 1 3 5 2
+P010 oracle=HIT naive=HIT OK | P010 56 0 2 2 3 5 6 18
+R011 oracle=EXCLUDED naive=EXCLUDED OK | R011 45 0 2 2 3 4 30 34
+P012 oracle=EXCLUDED naive=EXCLUDED OK | P012 55 0 2 1 6 9 4
+R013 oracle=EXCLUDED naive=EXCLUDED OK | R013 52 0 2 3 2 3 1 38 43
+P014 oracle=HIT naive=HIT OK | P014 48 2 2 3 3 5 9 10 27
+R015 oracle=EXCLUDED naive=EXCLUDED OK | R015 23 1 2 2 3 5 7 11
+P016 oracle=HIT naive=HIT OK | P016 25 1 2 1 2 7 4
+R017 oracle=EXCLUDED naive=EXCLUDED OK | R017 33 0 2 2 1 2 4 14
+P018 oracle=HIT naive=HIT OK | P018 46 2 2 3 3 5 6 15 20
+R019 oracle=HIT naive=HIT OK | R019 34 2 2 1 3 5 12
+P020 oracle=HIT naive=HIT OK | P020 32 1 2 3 6 9 3 15 30
+R021 oracle=HIT naive=HIT OK | R021 36 2 2 1 3 5 22
+P022 oracle=HIT naive=HIT OK | P022 47 1 2 1 5 7 1
+R023 oracle=EXCLUDED naive=EXCLUDED OK | R023 35 0 2 1 3 4 20
+P024 oracle=HIT naive=HIT OK | P024 34 0 2 3 1 2 4 6 12
+R025 oracle=EXCLUDED naive=EXCLUDED OK | R025 22 0 2 3 5 7 1 13 22
+P026 oracle=HIT naive=HIT OK | P026 36 0 2 2 2 3 1 5
+R027 oracle=EXCLUDED naive=EXCLUDED OK | R027 36 1 2 3 3 5 7 11 19
+P028 oracle=HIT naive=HIT OK | P028 24 2 2 2 3 5 1 2
+R029 oracle=HIT naive=HIT OK | R029 31 1 2 1 3 5 11
+P030 oracle=HIT naive=HIT OK | P030 25 2 2 3 3 5 9 13 15
+R031 oracle=EXCLUDED naive=EXCLUDED OK | R031 55 1 2 1 4 6 31
+P032 oracle=HIT naive=HIT OK | P032 26 1 2 1 4 6 1
+R033 oracle=HIT naive=HIT OK | R033 34 2 2 1 2 3 22
+P034 oracle=HIT naive=HIT OK | P034 22 0 2 2 4 6 2 8
+R035 oracle=EXCLUDED naive=EXCLUDED OK | R035 39 0 2 2 1 2 7 25
+P036 oracle=HIT naive=HIT OK | P036 36 1 2 3 3 5 2 9 15
+R037 oracle=HIT naive=HIT OK | R037 23 1 2 1 1 2 4
+P038 oracle=HIT naive=HIT OK | P038 34 1 2 3 3 5 6 7 12
+R039 oracle=HIT naive=HIT OK | R039 31 1 2 1 2 7 8
+P040 oracle=HIT naive=HIT OK | P040 30 0 2 3 3 4 2 7 14
+R041 oracle=HIT naive=HIT OK | R041 38 2 2 3 6 9 18 19 36
+P042 oracle=HIT naive=HIT OK | P042 44 0 2 1 4 6 10
+R043 oracle=HIT naive=HIT OK | R043 38 2 2 3 3 5 1 8 32
+P044 oracle=HIT naive=HIT OK | P044 36 1 2 1 3 4 9
+R045 oracle=EXCLUDED naive=EXCLUDED OK | R045 48 2 2 3 2 3 12 13 38
+P046 oracle=HIT naive=HIT OK | P046 43 0 2 2 3 5 1 10
+R047 oracle=HIT naive=HIT OK | R047 53 0 2 3 3 5 1 15 18
+P048 oracle=HIT naive=HIT OK | P048 52 1 2 3 6 9 3 12 27
+R049 oracle=EXCLUDED naive=EXCLUDED OK | R049 41 0 2 1 5 7 39
+P050 oracle=HIT naive=HIT OK | P050 60 2 2 3 5 7 10 35 42
+R051 oracle=EXCLUDED naive=EXCLUDED OK | R051 33 0 2 3 5 7 3 29 30
+P052 oracle=HIT naive=HIT OK | P052 35 2 2 3 6 9 3 12 18
+R053 oracle=EXCLUDED naive=EXCLUDED OK | R053 39 0 2 1 5 7 34
+P054 oracle=HIT naive=HIT OK | P054 28 0 2 1 4 6 2
+R055 oracle=HIT naive=HIT OK | R055 25 1 2 2 3 5 10 19
+P056 oracle=EXCLUDED naive=EXCLUDED OK | P056 52 0 2 3 4 6 8 9 44
+R057 oracle=EXCLUDED naive=EXCLUDED OK | R057 39 0 2 3 2 3 4 10 18
+P058 oracle=HIT naive=HIT OK | P058 20 0 2 3 3 5 1 8 9
+R059 oracle=HIT naive=HIT OK | R059 29 2 2 2 4 6 1 14
+P060 oracle=HIT naive=HIT OK | P060 54 2 2 2 3 5 9 45
+R061 oracle=EXCLUDED naive=EXCLUDED OK | R061 49 1 2 2 2 7 6 44
+P062 oracle=HIT naive=HIT OK | P062 44 2 2 2 3 5 15 24
+R063 oracle=HIT naive=HIT OK | R063 59 2 2 2 2 7 42 44
+P064 oracle=HIT naive=HIT OK | P064 60 2 2 2 4 6 12 16
+R065 oracle=EXCLUDED naive=EXCLUDED OK | R065 57 2 2 2 3 4 14 55
+P066 oracle=HIT naive=HIT OK | P066 25 2 2 1 3 4 1
+R067 oracle=EXCLUDED naive=EXCLUDED OK | R067 51 0 2 3 3 5 6 44 45
+P068 oracle=HIT naive=HIT OK | P068 35 1 2 1 1 2 4
+R069 oracle=EXCLUDED naive=EXCLUDED OK | R069 32 2 2 2 3 4 21 26
+P070 oracle=HIT naive=HIT OK | P070 38 1 2 2 5 7 2 10
+R071 oracle=HIT naive=HIT OK | R071 20 2 2 2 2 3 5 14
+P072 oracle=HIT naive=HIT OK | P072 49 1 2 2 3 5 2 9
+R073 oracle=EXCLUDED naive=EXCLUDED OK | R073 43 0 2 2 3 5 17 30
+P074 oracle=HIT naive=HIT OK | P074 57 1 2 1 3 5 9
+R075 oracle=EXCLUDED naive=EXCLUDED OK | R075 55 0 2 1 1 2 48
+P076 oracle=HIT naive=HIT OK | P076 21 2 2 2 2 7 1 5
+R077 oracle=EXCLUDED naive=EXCLUDED OK | R077 53 0 2 1 3 5 43
+P078 oracle=HIT naive=HIT OK | P078 21 1 2 2 3 5 1 20
+R079 oracle=EXCLUDED naive=EXCLUDED OK | R079 54 1 2 2 5 7 30 31
+P080 oracle=HIT naive=HIT OK | P080 60 2 2 2 3 5 8 25
+R081 oracle=HIT naive=HIT OK | R081 20 2 2 3 2 7 3 15 19
+P082 oracle=EXCLUDED naive=EXCLUDED OK | P082 41 0 2 3 3 5 2 8 27
+R083 oracle=EXCLUDED naive=EXCLUDED OK | R083 58 0 2 3 1 2 4 12 27
+P084 oracle=HIT naive=HIT OK | P084 60 1 2 2 3 5 10 13
+R085 oracle=HIT naive=HIT OK | R085 37 2 2 3 5 7 17 26 31
+P086 oracle=HIT naive=HIT OK | P086 58 0 2 1 5 7 10
+R087 oracle=EXCLUDED naive=EXCLUDED OK | R087 53 0 2 2 3 5 1 14
+P088 oracle=HIT naive=HIT OK | P088 39 1 2 3 5 7 1 4 6
+R089 oracle=HIT naive=HIT OK | R089 22 1 2 3 2 7 4 9 14
+P090 oracle=HIT naive=HIT OK | P090 39 2 2 2 3 5 10 20
+R091 oracle=EXCLUDED naive=EXCLUDED OK | R091 46 0 2 2 1 2 7 15
+P092 oracle=HIT naive=HIT OK | P092 26 0 2 1 6 9 1
+R093 oracle=EXCLUDED naive=EXCLUDED OK | R093 55 2 2 2 4 6 2 51
+P094 oracle=HIT naive=HIT OK | P094 26 1 2 2 6 9 12 18
+R095 oracle=HIT naive=HIT OK | R095 33 2 2 3 3 5 16 30 31
+P096 oracle=HIT naive=HIT OK | P096 42 1 2 3 1 2 3 7 9
+R097 oracle=EXCLUDED naive=EXCLUDED OK | R097 34 1 2 2 3 5 15 34
+P098 oracle=HIT naive=HIT OK | P098 35 0 2 1 3 4 16
+R099 oracle=EXCLUDED naive=EXCLUDED OK | R099 50 0 2 3 3 4 26 35 45
+P100 oracle=HIT naive=HIT OK | P100 48 1 2 3 1 2 4 6 8
+R101 oracle=HIT naive=HIT OK | R101 35 2 2 3 3 5 12 22 35
+P102 oracle=HIT naive=HIT OK | P102 33 2 2 1 3 5 1
+R103 oracle=EXCLUDED naive=EXCLUDED OK | R103 40 1 2 1 2 3 26
+P104 oracle=HIT naive=HIT OK | P104 35 1 2 2 6 9 2 12
+R105 oracle=HIT naive=HIT OK | R105 35 2 2 1 2 7 23
+P106 oracle=HIT naive=HIT OK | P106 23 0 2 1 5 7 1
+R107 oracle=HIT naive=HIT OK | R107 27 1 2 2 3 5 1 8
+P108 oracle=HIT naive=HIT OK | P108 60 0 2 2 3 5 10 20
+R109 oracle=HIT naive=HIT OK | R109 31 2 2 1 5 7 26
+P110 oracle=HIT naive=HIT OK | P110 32 0 2 2 3 5 4 9
+R111 oracle=EXCLUDED naive=EXCLUDED OK | R111 57 0 2 2 2 3 8 13
+P112 oracle=HIT naive=HIT OK | P112 24 1 2 2 3 5 2 10
+R113 oracle=EXCLUDED naive=EXCLUDED OK | R113 50 1 2 3 3 5 18 20 48
+P114 oracle=HIT naive=HIT OK | P114 47 1 2 2 5 7 2 12
+R115 oracle=EXCLUDED naive=EXCLUDED OK | R115 44 0 2 1 4 6 43
+P116 oracle=HIT naive=HIT OK | P116 25 2 2 2 6 9 1 8
+R117 oracle=HIT naive=HIT OK | R117 36 1 2 2 2 3 4 5
+P118 oracle=HIT naive=HIT OK | P118 52 0 2 2 3 5 2 9
+R119 oracle=HIT naive=HIT OK | R119 30 2 2 2 5 7 3 27
+P120 oracle=HIT naive=HIT OK | P120 46 0 2 2 3 5 2 8
+R121 oracle=EXCLUDED naive=EXCLUDED OK | R121 60 2 2 3 4 6 2 13 55
+P122 oracle=HIT naive=HIT OK | P122 41 1 2 2 4 6 1 12
+R123 oracle=EXCLUDED naive=EXCLUDED OK | R123 29 0 2 3 6 9 5 11 18
+P124 oracle=HIT naive=HIT OK | P124 50 2 2 3 3 4 9 12 16
+R125 oracle=HIT naive=HIT OK | R125 30 2 2 2 3 4 1 21
+P126 oracle=HIT naive=HIT OK | P126 26 0 2 2 2 3 5 8
+R127 oracle=HIT naive=HIT OK | R127 24 1 2 3 1 2 4 18 22
+P128 oracle=HIT naive=HIT OK | P128 48 2 2 2 4 6 1 10
+R129 oracle=EXCLUDED naive=EXCLUDED OK | R129 35 1 2 3 6 9 29 33 34
+P130 oracle=HIT naive=HIT OK | P130 44 0 2 1 1 2 4
+R131 oracle=HIT naive=HIT OK | R131 49 1 2 2 3 5 9 48
+P132 oracle=HIT naive=HIT OK | P132 60 2 2 2 3 5 6 30
+R133 oracle=EXCLUDED naive=EXCLUDED OK | R133 58 1 2 2 3 5 18 53
+P134 oracle=HIT naive=HIT OK | P134 52 1 2 3 6 9 12 18 36
+R135 oracle=HIT naive=HIT OK | R135 55 2 2 3 5 7 10 11 26
+P136 oracle=HIT naive=HIT OK | P136 29 2 2 3 3 5 6 12 13
+R137 oracle=EXCLUDED naive=EXCLUDED OK | R137 53 0 2 3 2 3 5 46 49
+P138 oracle=HIT naive=HIT OK | P138 49 2 2 2 3 5 1 15
+R139 oracle=EXCLUDED naive=EXCLUDED OK | R139 59 2 2 1 3 5 59
+P140 oracle=HIT naive=HIT OK | P140 22 2 2 1 3 4 12
+R141 oracle=EXCLUDED naive=EXCLUDED OK | R141 58 1 2 1 5 7 29
+P142 oracle=HIT naive=HIT OK | P142 24 0 2 1 2 7 1
+R143 oracle=EXCLUDED naive=EXCLUDED OK | R143 33 0 2 3 4 6 12 13 24
+P144 oracle=HIT naive=HIT OK | P144 48 1 2 1 6 9 1
+R145 oracle=HIT naive=HIT OK | R145 35 2 2 3 4 6 2 8 23
+P146 oracle=HIT naive=HIT OK | P146 59 1 2 1 3 5 8
+R147 oracle=EXCLUDED naive=EXCLUDED OK | R147 43 1 2 3 3 5 11 24 42
+P148 oracle=HIT naive=HIT OK | P148 47 0 2 3 3 4 6 8 10
+R149 oracle=HIT naive=HIT OK | R149 51 2 2 1 3 5 18
+P150 oracle=HIT naive=HIT OK | P150 20 1 2 3 3 5 1 9 18
+R151 oracle=HIT naive=HIT OK | R151 28 2 2 2 5 7 1 3
+P152 oracle=HIT naive=HIT OK | P152 35 2 2 3 1 2 4 9 20
+R153 oracle=EXCLUDED naive=EXCLUDED OK | R153 51 0 2 1 1 2 30
+P154 oracle=HIT naive=HIT OK | P154 59 2 2 2 4 6 2 16
+R155 oracle=EXCLUDED naive=EXCLUDED OK | R155 45 1 2 3 3 5 12 13 43
+P156 oracle=HIT naive=HIT OK | P156 53 2 2 3 5 7 3 4 6
+R157 oracle=EXCLUDED naive=EXCLUDED OK | R157 33 1 2 3 3 5 16 25 31
+P158 oracle=HIT naive=HIT OK | P158 36 0 2 3 3 5 2 7 8
+R159 oracle=HIT naive=HIT OK | R159 60 2 2 3 3 4 12 13 43
+P160 oracle=HIT naive=HIT OK | P160 55 1 2 2 6 9 3 54
+R161 oracle=EXCLUDED naive=EXCLUDED OK | R161 52 0 2 2 1 2 37 47
+P162 oracle=EXCLUDED naive=EXCLUDED OK | P162 52 0 2 3 1 2 3 16 48
+R163 oracle=EXCLUDED naive=EXCLUDED OK | R163 31 0 2 3 3 5 12 14 21
+P164 oracle=HIT naive=HIT OK | P164 60 2 2 3 2 3 1 5 15
+R165 oracle=HIT naive=HIT OK | R165 35 1 2 1 6 9 15
+P166 oracle=HIT naive=HIT OK | P166 25 2 2 3 4 6 2 3 8
+R167 oracle=EXCLUDED naive=EXCLUDED OK | R167 48 1 2 1 2 7 29
+P168 oracle=HIT naive=HIT OK | P168 41 1 2 2 3 5 12 25
+R169 oracle=HIT naive=HIT OK | R169 23 2 2 3 5 7 2 8 15
+P170 oracle=HIT naive=HIT OK | P170 22 0 2 1 3 4 6
+R171 oracle=EXCLUDED naive=EXCLUDED OK | R171 42 0 2 1 3 5 4
+P172 oracle=HIT naive=HIT OK | P172 48 1 2 1 3 5 7
+R173 oracle=HIT naive=HIT OK | R173 24 2 2 3 5 7 6 8 21
+P174 oracle=HIT naive=HIT OK | P174 55 2 2 3 2 3 6 9 54
+R175 oracle=HIT naive=HIT OK | R175 51 1 2 1 3 4 8
+P176 oracle=HIT naive=HIT OK | P176 53 1 2 2 3 4 1 16
+R177 oracle=HIT naive=HIT OK | R177 24 2 2 3 1 2 4 16 23
+P178 oracle=HIT naive=HIT OK | P178 60 1 2 1 3 5 22
+R179 oracle=EXCLUDED naive=EXCLUDED OK | R179 40 0 2 2 3 5 24 36
+P180 oracle=HIT naive=HIT OK | P180 43 0 2 2 3 5 15 25
+R181 oracle=HIT naive=HIT OK | R181 24 1 2 3 5 7 1 3 21
+P182 oracle=EXCLUDED naive=EXCLUDED OK | P182 35 0 2 2 2 3 1 12
+R183 oracle=HIT naive=HIT OK | R183 30 2 2 3 6 9 3 4 12
+P184 oracle=HIT naive=HIT OK | P184 54 1 2 2 3 5 10 15
+R185 oracle=HIT naive=HIT OK | R185 22 1 2 1 3 4 16
+P186 oracle=HIT naive=HIT OK | P186 32 2 2 3 6 9 3 12 18
+R187 oracle=HIT naive=HIT OK | R187 48 2 2 2 3 4 8 24
+P188 oracle=HIT naive=HIT OK | P188 53 2 2 2 2 7 1 8
+R189 oracle=EXCLUDED naive=EXCLUDED OK | R189 51 1 2 2 2 7 36 44
+P190 oracle=HIT naive=HIT OK | P190 38 1 2 1 2 3 9
+R191 oracle=HIT naive=HIT OK | R191 52 2 2 1 5 7 21
+P192 oracle=HIT naive=HIT OK | P192 35 1 2 1 4 6 10
+R193 oracle=EXCLUDED naive=EXCLUDED OK | R193 20 0 2 3 3 4 1 19 20
+P194 oracle=HIT naive=HIT OK | P194 56 1 2 3 2 3 6 8 36
+R195 oracle=EXCLUDED naive=EXCLUDED OK | R195 52 0 2 3 3 4 12 21 34
+P196 oracle=HIT naive=HIT OK | P196 38 1 2 3 3 5 8 15 26
+R197 oracle=EXCLUDED naive=EXCLUDED OK | R197 24 0 2 2 3 5 4 20
+P198 oracle=HIT naive=HIT OK | P198 56 1 2 2 5 7 14 28
+R199 oracle=HIT naive=HIT OK | R199 34 1 2 3 5 7 13 20 32
+P200 oracle=HIT naive=HIT OK | P200 35 0 2 2 3 5 6 9
+R201 oracle=HIT naive=HIT OK | R201 34 2 2 3 3 5 1 27 30
+P202 oracle=HIT naive=HIT OK | P202 27 1 2 2 3 4 1 7
+R203 oracle=HIT naive=HIT OK | R203 35 2 2 2 3 5 14 25
+P204 oracle=HIT naive=HIT OK | P204 34 1 2 1 1 2 3
+R205 oracle=HIT naive=HIT OK | R205 52 1 2 1 3 5 1
+P206 oracle=HIT naive=HIT OK | P206 53 1 2 2 3 4 7 20
+R207 oracle=EXCLUDED naive=EXCLUDED OK | R207 53 1 2 3 5 7 6 15 19
+P208 oracle=HIT naive=HIT OK | P208 22 2 2 1 4 6 1
+R209 oracle=HIT naive=HIT OK | R209 52 2 2 3 1 2 6 18 34
+P210 oracle=HIT naive=HIT OK | P210 58 2 2 3 2 7 1 5 16
+R211 oracle=EXCLUDED naive=EXCLUDED OK | R211 42 0 2 3 3 4 2 7 40
+P212 oracle=HIT naive=HIT OK | P212 22 0 2 1 3 5 2
+R213 oracle=EXCLUDED naive=EXCLUDED OK | R213 26 0 2 1 5 7 6
+P214 oracle=HIT naive=HIT OK | P214 60 2 2 3 5 7 2 4 49
+R215 oracle=HIT naive=HIT OK | R215 22 2 2 2 5 7 8 14
+P216 oracle=HIT naive=HIT OK | P216 24 0 2 3 2 3 1 6 18
+R217 oracle=HIT naive=HIT OK | R217 26 0 2 3 3 5 2 4 6
+P218 oracle=HIT naive=HIT OK | P218 59 1 2 1 4 6 2
+R219 oracle=EXCLUDED naive=EXCLUDED OK | R219 22 0 2 1 1 2 5
+P220 oracle=HIT naive=HIT OK | P220 48 1 2 2 5 7 12 17
+R221 oracle=HIT naive=HIT OK | R221 28 2 2 3 4 6 16 18 21
+P222 oracle=HIT naive=HIT OK | P222 37 1 2 1 3 4 6
+R223 oracle=EXCLUDED naive=EXCLUDED OK | R223 57 1 2 1 6 9 26
+P224 oracle=HIT naive=HIT OK | P224 42 1 2 1 3 4 7
+R225 oracle=HIT naive=HIT OK | R225 25 2 2 2 6 9 16 17
+P226 oracle=HIT naive=HIT OK | P226 46 1 2 1 6 9 36
+R227 oracle=EXCLUDED naive=EXCLUDED OK | R227 35 0 2 3 1 2 10 20 23
+P228 oracle=HIT naive=HIT OK | P228 21 2 2 3 4 6 1 5 9
+R229 oracle=EXCLUDED naive=EXCLUDED OK | R229 34 0 2 3 3 5 7 13 29
+P230 oracle=HIT naive=HIT OK | P230 34 1 2 3 3 5 7 12 15
+R231 oracle=HIT naive=HIT OK | R231 25 2 2 3 2 7 5 12 14
+P232 oracle=EXCLUDED naive=EXCLUDED OK | P232 25 0 2 2 6 9 1 16
+R233 oracle=EXCLUDED naive=EXCLUDED OK | R233 56 0 2 2 5 7 8 46
+P234 oracle=HIT naive=HIT OK | P234 50 2 2 3 4 6 7 28 32
+R235 oracle=EXCLUDED naive=EXCLUDED OK | R235 57 1 2 3 3 5 7 16 36
+P236 oracle=HIT naive=HIT OK | P236 29 1 2 1 2 3 4
+R237 oracle=EXCLUDED naive=EXCLUDED OK | R237 38 1 2 1 3 4 22
+P238 oracle=HIT naive=HIT OK | P238 56 2 2 2 3 5 7 10
+R239 oracle=HIT naive=HIT OK | R239 39 2 2 1 3 5 18
+P240 oracle=HIT naive=HIT OK | P240 49 1 2 3 5 7 8 35 40
+R241 oracle=HIT naive=HIT OK | R241 60 2 2 2 3 5 7 44
+P242 oracle=HIT naive=HIT OK | P242 40 1 2 3 2 3 4 5 8
+R243 oracle=HIT naive=HIT OK | R243 31 2 2 3 1 2 12 14 15
+P244 oracle=HIT naive=HIT OK | P244 25 0 2 1 2 3 4
+R245 oracle=HIT naive=HIT OK | R245 49 1 2 3 3 5 2 16 24
+P246 oracle=HIT naive=HIT OK | P246 37 2 2 2 3 5 1 14
+R247 oracle=HIT naive=HIT OK | R247 24 2 2 3 3 4 2 5 16
+P248 oracle=HIT naive=HIT OK | P248 46 1 2 1 4 6 2
+R249 oracle=EXCLUDED naive=EXCLUDED OK | R249 52 1 2 2 3 4 20 30
+P250 oracle=HIT naive=HIT OK | P250 30 2 2 1 2 3 1
+R251 oracle=HIT naive=HIT OK | R251 34 1 2 3 3 5 7 11 12
+P252 oracle=HIT naive=HIT OK | P252 41 1 2 1 2 7 3
+R253 oracle=EXCLUDED naive=EXCLUDED OK | R253 24 1 2 2 2 7 13 15
+P254 oracle=HIT naive=HIT OK | P254 60 2 2 1 5 7 14
+R255 oracle=EXCLUDED naive=EXCLUDED OK | R255 48 2 2 3 2 7 12 44 46
+P256 oracle=HIT naive=HIT OK | P256 52 2 2 1 2 7 14
+R257 oracle=EXCLUDED naive=EXCLUDED OK | R257 41 0 2 1 1 2 41
+P258 oracle=HIT naive=HIT OK | P258 59 0 2 1 2 7 1
+R259 oracle=EXCLUDED naive=EXCLUDED OK | R259 55 0 2 1 6 9 24
+P260 oracle=HIT naive=HIT OK | P260 28 0 2 2 5 7 10 12
+R261 oracle=HIT naive=HIT OK | R261 42 2 2 3 3 4 23 36 39
+P262 oracle=HIT naive=HIT OK | P262 38 1 2 2 3 5 1 2
+R263 oracle=HIT naive=HIT OK | R263 49 1 2 3 2 3 5 15 20
+P264 oracle=HIT naive=HIT OK | P264 21 0 2 1 3 5 9
+R265 oracle=HIT naive=HIT OK | R265 38 2 2 1 1 2 16
+P266 oracle=HIT naive=HIT OK | P266 43 0 2 3 4 6 2 10 40
+R267 oracle=EXCLUDED naive=EXCLUDED OK | R267 49 0 2 3 2 7 27 30 45
+P268 oracle=EXCLUDED naive=EXCLUDED OK | P268 27 0 2 3 4 6 3 18 22
+R269 oracle=HIT naive=HIT OK | R269 49 2 2 2 5 7 25 45
+P270 oracle=HIT naive=HIT OK | P270 31 1 2 2 3 5 10 30
+R271 oracle=EXCLUDED naive=EXCLUDED OK | R271 51 0 2 2 2 3 23 46
+P272 oracle=HIT naive=HIT OK | P272 53 2 2 1 2 7 1
+R273 oracle=EXCLUDED naive=EXCLUDED OK | R273 39 0 2 2 3 5 20 21
+P274 oracle=HIT naive=HIT OK | P274 45 1 2 3 2 7 5 14 45
+R275 oracle=EXCLUDED naive=EXCLUDED OK | R275 26 0 2 1 2 3 21
+P276 oracle=HIT naive=HIT OK | P276 51 0 2 1 3 4 7
+R277 oracle=EXCLUDED naive=EXCLUDED OK | R277 32 0 2 2 3 5 10 18
+P278 oracle=HIT naive=HIT OK | P278 23 2 2 3 6 9 3 4 5
+R279 oracle=HIT naive=HIT OK | R279 30 2 2 3 3 4 13 20 28
+P280 oracle=HIT naive=HIT OK | P280 57 1 2 3 6 9 1 8 10
+R281 oracle=EXCLUDED naive=EXCLUDED OK | R281 60 1 2 2 1 2 43 45
+P282 oracle=HIT naive=HIT OK | P282 35 2 2 3 3 5 2 10 12
+R283 oracle=HIT naive=HIT OK | R283 38 0 2 2 2 7 1 14
+P284 oracle=HIT naive=HIT OK | P284 37 0 2 2 3 5 6 9
+R285 oracle=EXCLUDED naive=EXCLUDED OK | R285 45 0 2 1 6 9 31
+P286 oracle=HIT naive=HIT OK | P286 37 1 2 3 6 9 1 3 27
+R287 oracle=EXCLUDED naive=EXCLUDED OK | R287 42 0 2 3 5 7 9 36 42
+P288 oracle=HIT naive=HIT OK | P288 53 2 2 3 3 5 4 20 30
+R289 oracle=HIT naive=HIT OK | R289 24 2 2 2 4 6 18 19
+P290 oracle=HIT naive=HIT OK | P290 41 2 2 3 3 5 15 20 25
+R291 oracle=HIT naive=HIT OK | R291 56 1 2 1 3 5 13
+P292 oracle=HIT naive=HIT OK | P292 46 0 2 1 1 2 3
+R293 oracle=HIT naive=HIT OK | R293 37 2 2 2 4 6 12 15
+P294 oracle=HIT naive=HIT OK | P294 41 2 2 2 3 4 8 12
+R295 oracle=EXCLUDED naive=EXCLUDED OK | R295 51 1 2 2 1 2 5 19
+P296 oracle=HIT naive=HIT OK | P296 40 1 2 3 3 5 10 20 25
+R297 oracle=EXCLUDED naive=EXCLUDED OK | R297 52 1 2 1 3 5 39
+P298 oracle=HIT naive=HIT OK | P298 59 1 2 1 3 5 2
+R299 oracle=EXCLUDED naive=EXCLUDED OK | R299 27 0 2 3 1 2 4 18 22
+P300 oracle=HIT naive=HIT OK | P300 32 0 2 3 5 7 1 14 19
+R301 oracle=HIT naive=HIT OK | R301 58 2 2 3 1 2 6 16 28
+P302 oracle=EXCLUDED naive=EXCLUDED OK | P302 22 0 2 2 2 3 4 11
+R303 oracle=HIT naive=HIT OK | R303 21 1 2 2 2 3 8 9
+P304 oracle=HIT naive=HIT OK | P304 20 1 2 2 3 5 1 6
+R305 oracle=EXCLUDED naive=EXCLUDED OK | R305 43 0 2 2 3 5 14 40
+P306 oracle=HIT naive=HIT OK | P306 59 0 2 3 3 5 1 2 10
+R307 oracle=HIT naive=HIT OK | R307 42 2 2 1 3 5 41
+P308 oracle=HIT naive=HIT OK | P308 35 0 2 2 4 6 2 8
+R309 oracle=HIT naive=HIT OK | R309 38 2 2 2 6 9 3 10
+P310 oracle=HIT naive=HIT OK | P310 32 2 2 3 2 3 4 9 12
+R311 oracle=EXCLUDED naive=EXCLUDED OK | R311 48 0 2 3 5 7 16 33 44
+P312 oracle=HIT naive=HIT OK | P312 51 2 2 3 2 7 1 11 14
+R313 oracle=EXCLUDED naive=EXCLUDED OK | R313 49 0 2 1 4 6 40
+P314 oracle=EXCLUDED naive=EXCLUDED OK | P314 32 0 2 3 2 7 9 25 32
+R315 oracle=HIT naive=HIT OK | R315 39 2 2 1 4 6 2
+P316 oracle=HIT naive=HIT OK | P316 34 2 2 1 3 5 1
+R317 oracle=HIT naive=HIT OK | R317 41 2 2 1 2 3 32
+P318 oracle=HIT naive=HIT OK | P318 59 1 2 2 3 4 2 6
+R319 oracle=EXCLUDED naive=EXCLUDED OK | R319 22 0 2 1 2 7 12
+P320 oracle=EXCLUDED naive=EXCLUDED OK | P320 25 0 2 1 5 7 3
+R321 oracle=HIT naive=HIT OK | R321 29 2 2 3 3 5 18 21 25
+P322 oracle=HIT naive=HIT OK | P322 56 2 2 1 3 5 1
+R323 oracle=EXCLUDED naive=EXCLUDED OK | R323 34 0 2 1 2 7 27
+P324 oracle=HIT naive=HIT OK | P324 56 0 2 2 1 2 3 9
+R325 oracle=HIT naive=HIT OK | R325 27 0 2 2 3 5 9 18
+P326 oracle=HIT naive=HIT OK | P326 42 1 2 3 5 7 1 12 14
+R327 oracle=HIT naive=HIT OK | R327 23 1 2 1 3 5 13
+P328 oracle=HIT naive=HIT OK | P328 55 0 2 3 2 7 4 5 11
+R329 oracle=HIT naive=HIT OK | R329 29 2 2 2 3 5 4 12
+P330 oracle=HIT naive=HIT OK | P330 58 0 2 1 5 7 35
+R331 oracle=EXCLUDED naive=EXCLUDED OK | R331 55 2 2 3 1 2 15 21 46
+P332 oracle=EXCLUDED naive=EXCLUDED OK | P332 22 0 2 2 6 9 3 21
+R333 oracle=HIT naive=HIT OK | R333 49 2 2 2 2 3 14 16
+P334 oracle=HIT naive=HIT OK | P334 45 2 2 1 5 7 6
+R335 oracle=HIT naive=HIT OK | R335 44 2 2 2 3 5 12 42
+P336 oracle=HIT naive=HIT OK | P336 60 2 2 1 2 3 4
+R337 oracle=EXCLUDED naive=EXCLUDED OK | R337 20 1 2 1 1 2 10
+P338 oracle=HIT naive=HIT OK | P338 30 2 2 3 3 5 8 11 24
+R339 oracle=EXCLUDED naive=EXCLUDED OK | R339 54 1 2 2 4 6 1 21
+P340 oracle=HIT naive=HIT OK | P340 48 2 2 2 2 7 4 16
+R341 oracle=EXCLUDED naive=EXCLUDED OK | R341 53 0 2 1 3 5 17
+P342 oracle=HIT naive=HIT OK | P342 38 1 2 1 3 4 9
+R343 oracle=EXCLUDED naive=EXCLUDED OK | R343 52 0 2 3 2 7 8 12 48
+P344 oracle=HIT naive=HIT OK | P344 55 0 2 1 1 2 4
+R345 oracle=EXCLUDED naive=EXCLUDED OK | R345 49 2 2 1 2 3 44
+P346 oracle=EXCLUDED naive=EXCLUDED OK | P346 56 1 2 3 1 2 3 12 52
+R347 oracle=EXCLUDED naive=EXCLUDED OK | R347 60 0 2 1 2 3 38
+P348 oracle=HIT naive=HIT OK | P348 58 0 2 2 6 9 2 18
+R349 oracle=EXCLUDED naive=EXCLUDED OK | R349 55 0 2 2 1 2 4 34
+P350 oracle=HIT naive=HIT OK | P350 26 2 2 2 4 6 1 16
+R351 oracle=EXCLUDED naive=EXCLUDED OK | R351 35 0 2 2 3 5 20 22
+P352 oracle=HIT naive=HIT OK | P352 24 2 2 2 5 7 2 12
+R353 oracle=EXCLUDED naive=EXCLUDED OK | R353 53 1 2 2 3 5 24 46
+P354 oracle=HIT naive=HIT OK | P354 46 0 2 2 5 7 10 25
+R355 oracle=EXCLUDED naive=EXCLUDED OK | R355 45 0 2 1 2 7 17
+P356 oracle=HIT naive=HIT OK | P356 55 2 2 2 4 6 2 5
+R357 oracle=EXCLUDED naive=EXCLUDED OK | R357 49 1 2 3 3 5 4 12 40
+P358 oracle=HIT naive=HIT OK | P358 26 0 2 1 3 4 12
+R359 oracle=EXCLUDED naive=EXCLUDED OK | R359 47 0 2 2 4 6 32 37
+P360 oracle=HIT naive=HIT OK | P360 40 2 2 1 2 7 9
+R361 oracle=EXCLUDED naive=EXCLUDED OK | R361 46 0 2 1 3 5 14
+P362 oracle=HIT naive=HIT OK | P362 41 1 2 3 3 5 2 7 12
+R363 oracle=HIT naive=HIT OK | R363 23 2 2 1 2 7 1
+P364 oracle=HIT naive=HIT OK | P364 40 0 2 1 4 6 36
+R365 oracle=EXCLUDED naive=EXCLUDED OK | R365 46 0 2 2 3 4 5 28
+P366 oracle=HIT naive=HIT OK | P366 32 0 2 3 3 4 2 6 16
+R367 oracle=HIT naive=HIT OK | R367 36 2 2 3 3 4 10 18 29
+P368 oracle=HIT naive=HIT OK | P368 22 2 2 1 1 2 3
+R369 oracle=HIT naive=HIT OK | R369 30 1 2 3 3 5 8 17 24
+P370 oracle=HIT naive=HIT OK | P370 22 2 2 2 4 6 16 22
+R371 oracle=EXCLUDED naive=EXCLUDED OK | R371 49 1 2 3 2 7 19 41 49
+P372 oracle=HIT naive=HIT OK | P372 25 2 2 2 3 5 1 15
+R373 oracle=EXCLUDED naive=EXCLUDED OK | R373 23 1 2 1 3 5 23
+P374 oracle=HIT naive=HIT OK | P374 44 1 2 1 3 5 6
+R375 oracle=HIT naive=HIT OK | R375 22 0 2 1 3 5 10
+P376 oracle=HIT naive=HIT OK | P376 21 2 2 1 3 5 1
+R377 oracle=EXCLUDED naive=EXCLUDED OK | R377 24 0 2 1 4 6 22
+P378 oracle=HIT naive=HIT OK | P378 44 1 2 1 3 5 1
+R379 oracle=EXCLUDED naive=EXCLUDED OK | R379 58 1 2 1 2 7 31
+P380 oracle=HIT naive=HIT OK | P380 22 2 2 2 3 5 2 6
+R381 oracle=HIT naive=HIT OK | R381 27 2 2 3 3 4 8 17 20
+P382 oracle=HIT naive=HIT OK | P382 20 2 2 2 5 7 12 19
+R383 oracle=EXCLUDED naive=EXCLUDED OK | R383 41 0 2 1 1 2 31
+P384 oracle=EXCLUDED naive=EXCLUDED OK | P384 52 0 2 3 4 6 2 3 14
+R385 oracle=HIT naive=HIT OK | R385 26 0 2 1 1 2 3
+P386 oracle=HIT naive=HIT OK | P386 36 1 2 3 3 5 2 13 15
+R387 oracle=HIT naive=HIT OK | R387 42 2 2 1 6 9 17
+P388 oracle=HIT naive=HIT OK | P388 50 0 2 1 6 9 36
+R389 oracle=HIT naive=HIT OK | R389 29 1 2 2 4 6 1 17
+P390 oracle=HIT naive=HIT OK | P390 26 0 2 1 3 4 9
+R391 oracle=EXCLUDED naive=EXCLUDED OK | R391 42 1 2 2 5 7 21 39
+P392 oracle=HIT naive=HIT OK | P392 33 1 2 2 5 7 1 20
+R393 oracle=HIT naive=HIT OK | R393 37 0 2 2 3 5 2 6
+P394 oracle=HIT naive=HIT OK | P394 23 2 2 3 1 2 3 9 18
+R395 oracle=EXCLUDED naive=EXCLUDED OK | R395 25 1 2 1 1 2 22
+P396 oracle=HIT naive=HIT OK | P396 44 2 2 3 3 5 9 12 25
+R397 oracle=HIT naive=HIT OK | R397 46 2 2 1 3 5 20
+P398 oracle=HIT naive=HIT OK | P398 27 2 2 3 3 5 9 10 13
+R399 oracle=EXCLUDED naive=EXCLUDED OK | R399 53 0 2 3 3 5 29 34 40

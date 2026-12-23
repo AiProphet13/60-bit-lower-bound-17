@@ -1,0 +1,6 @@
+level 1 states 8 t=0.0002732s
+level 2 states 70 t=0.0004805s
+level 3 states 845 t=0.0009428s
+level 4 states 14097 t=0.0076686s
+level 5 states 297358 t=0.380043s
+level 6 states 4171716 t=9.89019s

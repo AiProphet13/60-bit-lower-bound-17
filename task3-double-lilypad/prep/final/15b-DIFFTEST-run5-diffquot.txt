@@ -1,0 +1,61 @@
+base puzzles: 2500 (seed 5151, kinds V) plus 3 fixed; solver v3 modes ON
+oracle: rc 0, 2.1 s, 9409 verdicts {'EXCLUDED': 6583, 'HIT': 2826}
+oracle monotone in the budget: yes; bases skipped for an oracle timeout: 0
+solver instances: 5087 {'tight_yes': 2503, 'tight_no': 2503, 'loose_yes': 81}
+mode default_checkclose   rc 0,    1.0 s: agree 5087, DISAGREE 0
+mode weak                 rc 0,    1.0 s: agree 5087, DISAGREE 0
+mode none_nobound         rc 0,    1.0 s: agree 5087, DISAGREE 0
+mode all                  rc 0,   12.1 s: agree 5087, DISAGREE 0
+mode ns                   rc 0,    1.6 s: agree 5087, DISAGREE 0
+mode ns_two_checkclose    rc 0,    6.9 s: agree 5087, DISAGREE 0
+mode strong_two           rc 0,    1.1 s: agree 5087, DISAGREE 0
+mode none_nobound_two     rc 0,   12.1 s: agree 5087, DISAGREE 0
+mode all_two              rc 0,    1.7 s: agree 5087, DISAGREE 0
+mode dd=NH-1          NH=2  rc 0,    0.6 s: agree 2497, DISAGREE 0
+mode dd=NH-1          NH=3  rc 0,    0.6 s: agree 1664, DISAGREE 0
+mode dd=NH-3          NH=3  rc 0,    0.4 s: agree 1664, DISAGREE 0
+mode dd=NH-3 ns two   NH=3  rc 0,    0.4 s: agree 1664, DISAGREE 0
+count-all with and without the collapse: sets with a completion differ in 0 instances
+coverage:
+   NH=0 tight_no                                                               8
+   NH=1 tight_no                                                             910
+   NH=1 tight_yes                                                              8
+   NH=2 loose_yes                                                              2
+   NH=2 tight_no                                                            1585
+   NH=2 tight_yes                                                            910
+   NH=3 loose_yes                                                             79
+   NH=3 tight_yes                                                           1585
+   collapse found a completion through path1: loose_yes                       81
+   collapse found a completion through path1: tight_yes                     1139
+   collapse found a completion through path2a: loose_yes                      81
+   collapse found a completion through path2a: tight_yes                    2384
+   collapse found a completion through path2b_beta: loose_yes                 65
+   collapse found a completion through path2b_beta: tight_yes               1027
+   group filter killed a last-helper call: loose_yes                          12
+   group filter killed a last-helper call: tight_no                         2144
+   group filter killed a last-helper call: tight_yes                        1193
+   growth prune cut something: tight_no                                        1
+   growth prune cut something: tight_yes                                       1
+   non-square prune active (strong form): loose_yes                           12
+   non-square prune active (strong form): tight_no                           573
+   non-square prune active (strong form): tight_yes                          573
+   non-square prune active (weak form): loose_yes                             42
+   non-square prune active (weak form): tight_no                            1233
+   non-square prune active (weak form): tight_yes                           1233
+   strong prune active: tight_no                                              72
+   strong prune active: tight_yes                                             72
+   strong prune cut MORE than the weak one: tight_no                           1
+   strong prune cut MORE than the weak one: tight_yes                          1
+   tight_yes solved ONLY through path 2a / 2b-beta                          1355
+   tight_yes with 2 to 5 solution paths (count-all)                          911
+   tight_yes with 6 or more solution paths (count-all)                       794
+   tight_yes with exactly 1 solution paths (count-all)                       798
+   two-helper collapse used: loose_yes                                        53
+   two-helper collapse used: tight_no                                       1585
+   two-helper collapse used: tight_yes                                      2117
+   unforced last helper (full enumeration): tight_no                           3
+   unforced last helper (full enumeration): tight_yes                         26
+   fixed gap05: gap05_nh0 oracle EXCLUDED, gap05_nh1 oracle HIT
+   fixed gap06: gap06_nh0 oracle EXCLUDED, gap06_nh1 oracle HIT
+   fixed gap25: gap25_nh1 oracle EXCLUDED, gap25_nh2 oracle HIT
+DIFFTEST: PASS (0 disagreements)

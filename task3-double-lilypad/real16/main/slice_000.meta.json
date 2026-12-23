@@ -1,0 +1,1 @@
+{"rc": 0, "wall_s": 154.1, "peak_gib": 1.68, "exe_sha256": "c9afb015bf3076e9d580b377db65b4cb7282ac84f429839e270523af3207b3aa", "out_sha256": "621c340a10a329432b794cdf4702e08d9c73ed6026c4946a7ff66bf018544e56", "solver_args": ["--nh", "9", "--dd", "6", "--require-strong", "--threads", "6", "--prune", "nonsquare", "--two-helper", "--range", "0", "1447405"]}

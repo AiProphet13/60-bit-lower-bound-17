@@ -1,0 +1,7 @@
+level 1 states 8 t=0.0001648s
+level 2 states 70 t=0.0003349s
+level 3 states 845 t=0.0007464s
+level 4 states 14097 t=0.0069707s
+level 5 states 309632 t=0.235024s
+level 6 states 5694056 t=11.7096s
+progress 28480 / 5694056 terminals, 13.7393 s elapsed

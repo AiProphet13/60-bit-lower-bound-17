@@ -1,0 +1,14 @@
+start 08:07:13
+01-regression-13 rc=0
+02-regression-14 rc=0
+03-nh8-strong rc=0
+03b-nh8-weak rc=0
+03c-nh8-none rc=0
+04-nh8-nonsquare rc=0
+05-nh8-nonsquare-two rc=0
+06-nh8-strong-two rc=0
+07-nh8-none-two rc=0
+crosscheck rc=0
+slices rc=0
+controls rc=1
+end 08:31:39

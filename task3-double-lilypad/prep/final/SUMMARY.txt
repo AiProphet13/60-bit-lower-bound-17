@@ -1,0 +1,30 @@
+PASS the checks ran on the present source and program                           source sha256 f3db9b7085f5580b...
+PASS v3 = reviewed v2: 13 instructions (6 helpers), the pack's settings         states 1 8 70 845 13862 178596; last-helper calls 178596; EXCLUDED in 0 s
+PASS v3 = reviewed v2: 14 instructions (7 helpers), the pack's settings         states 1 8 70 845 14097 311216 6622729; last-helper calls 6622729; EXCLUDED in 16 s
+PASS v3 = reviewed v2: 15 instructions, strong prune                            states 1 8 70 845 14097 311385 6834330; last-helper calls 152876033; EXCLUDED in 44 s
+PASS v3 = reviewed v2: 15 instructions, weak prune                              states 1 8 70 845 14097 311629 8759580; last-helper calls 590013698; EXCLUDED in 86 s
+PASS v3 = reviewed v2: 15 instructions, no growth prune                         states 1 8 70 845 14097 311629 8760038; last-helper calls 692346084; EXCLUDED in 101 s
+PASS 15 instructions, non-square prune, plain                                   EXCLUDED in 31 s; 4171716 sets
+PASS 15 instructions, non-square prune + collapse                               EXCLUDED in 16 s; 4171716 sets; collapsed 4171707, enumerated 9
+PASS 15 instructions, strong prune + collapse                                   EXCLUDED in 25 s; 6834330 sets; collapsed 6834321, enumerated 9
+PASS 15 instructions, no growth prune + collapse                                EXCLUDED in 26 s; 8760038 sets; collapsed 8760029, enumerated 9
+PASS same stored sets with and without the collapse: 04-nh8-nonsquare / 05-nh8-nonsquare-two fingerprint 12901629084766335513
+PASS same stored sets with and without the collapse: 03-nh8-strong / 06-nh8-strong-two fingerprint 6098229139342335642
+PASS same stored sets with and without the collapse: 03c-nh8-none / 07-nh8-none-two fingerprint 1181096522636494572
+PASS streaming cross-checks: stored level (weighted) = streamed level, every counter 5 of 5 pairs identical
+PASS 5 slices merged = one run (15 instructions, real-run settings), every counter terminals 4171716, path2b candidates 64382100
+PASS slice driver (version 2) refuses every attack case; a solvable puzzle gives HIT, exit code 10 20 cases
+PASS independent verifier (other worker's code) accepts the 5-slice run         215 checks OK
+PASS planted controls and mutants (15 and 16 instructions)                      22 OK lines
+PASS differential test against the oracle: 12-DIFFTEST-run1                     11263 instances, 17 mode runs with 0 disagreements
+PASS differential test against the oracle: 13-DIFFTEST-run2-tall                15905 instances, 17 mode runs with 0 disagreements
+PASS differential test against the oracle: 14-DIFFTEST-run3-forms               11856 instances, 13 mode runs with 0 disagreements
+PASS differential test against the oracle: 15-DIFFTEST-run4-collapse            16495 instances, 17 mode runs with 0 disagreements
+PASS differential test against the oracle: 15b-DIFFTEST-run5-diffquot           5087 instances, 13 mode runs with 0 disagreements
+PASS differential tests: instances in all five batches                          60606 (the first three batches are the 39,024 of the v2 report)
+PASS extra mutants (pair-table systems 3, 4, 5 and six inverse forms)           9 killed
+PASS 1% pilot of the 16-instruction run, non-square prune + collapse            86845 of 8684434 sets in 20 s; projected 18 minutes; peak memory 1.87 GiB
+PASS 1% pilot of the 16-instruction run, strong prune + collapse                87599 of 8759828 sets in 22 s; projected 21 minutes; peak memory 1.46 GiB
+PASS 1% pilot of the 16-instruction run, non-square prune, plain                86845 of 8684434 sets in 45 s; projected 55 minutes; peak memory 1.44 GiB
+
+ALL GATES HOLD

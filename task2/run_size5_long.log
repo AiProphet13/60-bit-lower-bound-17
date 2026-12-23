@@ -1,0 +1,21 @@
+hunt_22: universe size=5529, helper set size=16 (program 1 and program 2 have the SAME helper set)
+  FOUND phase=CONTROL_k_equals_W(expect all found) W={} k=0 X={}
+  FOUND phase=CONTROL_k_equals_W(expect all found) W={7} k=1 X={7}
+  FOUND phase=CONTROL_k_equals_W(expect all found) W={7,39} k=2 X={7,39}
+  FOUND phase=CONTROL_k_equals_W(expect all found) W={7} k=1 X={7}
+  FOUND phase=CONTROL_k_equals_W(expect all found) W={7,39} k=2 X={7,39}
+  FOUND phase=CONTROL_k_equals_W(expect all found) W={536870912,288230376151711744} k=2 X={536870912,288230376151711744}
+  FOUND phase=CONTROL_k_equals_W(expect all found) W={536870912,288230376151711744} k=2 X={536870912,288230376151711744}
+  FOUND phase=CONTROL_k_equals_W(expect all found) W={125,1000,1000000} k=3 X={40,1000,1000000}
+  FOUND phase=CONTROL_k_equals_W(expect all found) W={125,1000,1000000} k=3 X={40,1000,1000000}
+  FOUND phase=CONTROL_k_equals_W(expect all found) W={16384,268435456,536870912} k=3 X={8192,65536,536870912}
+  FOUND phase=CONTROL_k_equals_W(expect all found) W={16384,268435456,536870912} k=3 X={8192,65536,536870912}
+PHASE CONTROL_k_equals_W(expect all found): tasks=11 exhaustive_no=0 found=11 timed_out=0 not_started=0 nodes=85112 seconds=1.16
+CONTROL passed: 11/11 re-found
+PHASE W_size1_all_subsets_unrestricted: tasks=16 exhaustive_no=16 found=0 timed_out=0 not_started=0 nodes=16 seconds=0.00
+PHASE W_size2_all_subsets_unrestricted: tasks=120 exhaustive_no=120 found=0 timed_out=0 not_started=0 nodes=688 seconds=0.00
+PHASE W_size3_all_subsets_unrestricted: tasks=560 exhaustive_no=560 found=0 timed_out=0 not_started=0 nodes=275854 seconds=0.31
+PHASE W_size5_contiguous_windows_RESTRICTED_universe_LONG: tasks=20 exhaustive_no=20 found=0 timed_out=0 not_started=0 nodes=22910894 seconds=79.57
+TOTAL successes: 0
+TOTAL seconds=81.04
+rc=0

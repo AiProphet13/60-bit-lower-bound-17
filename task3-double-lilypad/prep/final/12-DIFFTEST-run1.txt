@@ -1,0 +1,87 @@
+base puzzles: 6000 (seed 20261223, kinds AABBCDEEET) plus 3 fixed; solver v3 modes ON
+oracle: rc 0, 8.5 s, 29284 verdicts {'EXCLUDED': 6329, 'HIT': 22955}
+oracle monotone in the budget: yes; bases skipped for an oracle timeout: 0
+solver instances: 11263 {'tight_yes': 5883, 'tight_no': 3562, 'loose_yes': 1698, 'never_no': 120}
+mode default_checkclose   rc 0,    1.4 s: agree 11263, DISAGREE 0
+mode weak                 rc 0,    1.5 s: agree 11263, DISAGREE 0
+mode none_nobound         rc 0,    1.7 s: agree 11263, DISAGREE 0
+mode all                  rc 0,    4.3 s: agree 11263, DISAGREE 0
+mode ns                   rc 0,    1.7 s: agree 11263, DISAGREE 0
+mode ns_two_checkclose    rc 0,    1.6 s: agree 11263, DISAGREE 0
+mode strong_two           rc 0,    1.5 s: agree 11263, DISAGREE 0
+mode none_nobound_two     rc 0,    1.5 s: agree 11263, DISAGREE 0
+mode all_two              rc 0,    9.9 s: agree 11263, DISAGREE 0
+mode dd=NH-1          NH=2  rc 0,    0.7 s: agree 2063, DISAGREE 0
+mode dd=NH-1          NH=3  rc 0,    0.3 s: agree 800, DISAGREE 0
+mode dd=NH-1          NH=4  rc 0,    0.9 s: agree 301, DISAGREE 0
+mode dd=NH-3          NH=3  rc 0,    0.4 s: agree 800, DISAGREE 0
+mode dd=NH-3          NH=4  rc 0,    1.3 s: agree 301, DISAGREE 0
+mode dd=NH-3 ns two   NH=3  rc 0,    0.5 s: agree 800, DISAGREE 0
+mode dd=NH-3 ns two   NH=4  rc 0,    1.3 s: agree 301, DISAGREE 0
+mode dd=NH-4 ns two   NH=4  rc 0,    1.3 s: agree 301, DISAGREE 0
+count-all with and without the collapse: sets with a completion differ in 0 instances
+coverage:
+   NH=0 tight_no                                                            1981
+   NH=0 tight_yes                                                           2321
+   NH=1 loose_yes                                                            711
+   NH=1 tight_no                                                            1105
+   NH=1 tight_yes                                                           1981
+   NH=2 loose_yes                                                            592
+   NH=2 tight_no                                                             366
+   NH=2 tight_yes                                                           1105
+   NH=3 loose_yes                                                            324
+   NH=3 tight_no                                                             110
+   NH=3 tight_yes                                                            366
+   NH=4 loose_yes                                                             71
+   NH=4 never_no                                                             120
+   NH=4 tight_yes                                                            110
+   collapse found a completion through path1: loose_yes                       15
+   collapse found a completion through path1: tight_yes                       50
+   collapse found a completion through path2a: loose_yes                       4
+   collapse found a completion through path2b_beta: loose_yes                 15
+   collapse found a completion through path2b_beta: tight_yes                 26
+   group filter killed a last-helper call: loose_yes                          51
+   group filter killed a last-helper call: never_no                           69
+   group filter killed a last-helper call: tight_no                          317
+   group filter killed a last-helper call: tight_yes                         293
+   growth prune cut something: loose_yes                                      15
+   growth prune cut something: never_no                                        3
+   growth prune cut something: tight_no                                      434
+   growth prune cut something: tight_yes                                      87
+   non-square prune active (strong form): loose_yes                           36
+   non-square prune active (strong form): never_no                             7
+   non-square prune active (strong form): tight_no                           140
+   non-square prune active (strong form): tight_yes                          161
+   non-square prune active (weak form): loose_yes                            565
+   non-square prune active (weak form): never_no                              88
+   non-square prune active (weak form): tight_no                            1454
+   non-square prune active (weak form): tight_yes                           1992
+   non-square prune cut MORE than the strong/weak one: loose_yes              18
+   non-square prune cut MORE than the strong/weak one: never_no               20
+   non-square prune cut MORE than the strong/weak one: tight_no              129
+   non-square prune cut MORE than the strong/weak one: tight_yes             143
+   strong prune active: loose_yes                                             56
+   strong prune active: never_no                                              10
+   strong prune active: tight_no                                             192
+   strong prune active: tight_yes                                            192
+   strong prune cut MORE than the weak one: loose_yes                          5
+   strong prune cut MORE than the weak one: never_no                           1
+   strong prune cut MORE than the weak one: tight_no                          24
+   strong prune cut MORE than the weak one: tight_yes                         16
+   tight_yes solved ONLY through path 2a / 2b-beta                             1
+   tight_yes with 2 to 5 solution paths (count-all)                         1464
+   tight_yes with 6 or more solution paths (count-all)                      1055
+   tight_yes with exactly 1 solution paths (count-all)                      3364
+   two-helper collapse used: loose_yes                                        13
+   two-helper collapse used: never_no                                         20
+   two-helper collapse used: tight_no                                         33
+   two-helper collapse used: tight_yes                                        61
+   unforced last helper (full enumeration): loose_yes                        414
+   unforced last helper (full enumeration): never_no                          76
+   unforced last helper (full enumeration): tight_no                         526
+   unforced last helper (full enumeration): tight_yes                       1760
+   value sets of 9 or more values at the levels: loose_yes                     9
+   fixed gap05: gap05_nh0 oracle EXCLUDED, gap05_nh1 oracle HIT
+   fixed gap06: gap06_nh0 oracle EXCLUDED, gap06_nh1 oracle HIT, gap06_nh2 oracle HIT
+   fixed gap25: gap25_nh1 oracle EXCLUDED, gap25_nh2 oracle HIT, gap25_nh3 oracle HIT
+DIFFTEST: PASS (0 disagreements)

@@ -1,0 +1,12 @@
+INSTANCE q8_path2b NH=8 lim=1000000000000000000 starts=[3 5] targets=[998000999000 998000999001 998000999875 998001000999 998001001000 998001000000000 998001000000125] group_masks=[96 24 7] prune=nonsquare G=31591154 high_conditions=hold Gns=99934 nonsquare=strong two_helper=1 pairs=8 bound_filter=1 dd=6 threads=6 all=1
+LEVELS states: 1 8 70 845 14097 309632 5694056 | with_hits: 0 0 0 0 0 0 8 | pruned_by_growth: 7275705 | full_before_terminals: 0 | large_sets: 8 | generated: 0 8 98 1362 25115 606626 18460816 | pruned_at: 0 0 0 0 0 6712 7268993
+TERMINALS total=5694056 processed=5694056 with_hits=8 range=0-5694056 fingerprint=10259278437838900756
+PHASE2 expansions=11459308 skipped_by_threshold=8521478 k1_case1=1014 k1_case2=772 k1_case3=4827221 last_helper_calls=4829007 dead_by_groups=1926298 unforced=284 candidates=41885266 one_step_ok=62741 partial_hits=5519 full_hits=5 (early 0, case1 0, case2 2, case3 3)
+DEPTHS depth7_generated=11459308 depth7_skipped=8521478 prelast_states_with_hit=3 terminals_with_hit=3
+TWOHELPER collapsed=5559803 not_collapsed=134253 path1_tried=1311831 path2a_tried=579346 path2b_candidates=88768888 path2b_alpha_tried=0 path2b_beta_tried=12825122 hits_path1=2 hits_path2a=1 hits_path2b_alpha=0 hits_path2b_beta=2
+COUNTERS last_helper_calls=4829007 dead_by_groups=1926298 unforced=284 candidates=41885266 one_step_ok=62741 partial_hits=5519 k1_case1=1014 k1_case2=772 k1_case3=4827221 full_early=0 full_case1=0 full_case2=2 full_case3=3 collapsed=5559803 not_collapsed=134253 path1_tried=1311831 path2a_tried=579346 path2b_candidates=88768888 path2b_alpha_tried=0 path2b_beta_tried=12825122 hits_path1=2 hits_path2a=1 hits_path2b_alpha=0 hits_path2b_beta=2 prelast_states_with_hit=3 depth7_generated=11459308 depth7_skipped=8521478
+WITNESS case=3 helpers=8 : 1 8 25 125 1000 999000 1000000 998001000000
+WITNESS case=3 helpers=8 : 1 8 25 125 999 1000 999000 998001000000
+WITNESS case=3 helpers=8 : 8 25 125 999 1000 999000 1000000 998001000000
+STATUS q8_path2b HIT (at most 8 helpers, i.e. at most 15 instructions) seconds=37.5116
+RESULT q8_path2b HIT

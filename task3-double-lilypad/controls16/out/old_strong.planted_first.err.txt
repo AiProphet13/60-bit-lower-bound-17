@@ -1,0 +1,167 @@
+level 1 states 8 t=0.0001975s
+level 2 states 70 t=0.0004437s
+level 3 states 845 t=0.0009181s
+level 4 states 14097 t=0.008535s
+level 5 states 311385 t=0.394053s
+level 6 states 6834862 t=10.1103s
+progress 34176 / 6834862 terminals, 11.8826 s elapsed
+progress 68352 / 6834862 terminals, 11.9248 s elapsed
+progress 102528 / 6834862 terminals, 11.9702 s elapsed
+progress 136704 / 6834862 terminals, 12.0032 s elapsed
+progress 170880 / 6834862 terminals, 12.0382 s elapsed
+progress 205056 / 6834862 terminals, 12.0716 s elapsed
+progress 239232 / 6834862 terminals, 12.1163 s elapsed
+progress 273408 / 6834862 terminals, 12.1625 s elapsed
+progress 307584 / 6834862 terminals, 12.2128 s elapsed
+progress 341760 / 6834862 terminals, 12.2475 s elapsed
+progress 375936 / 6834862 terminals, 12.2834 s elapsed
+progress 410112 / 6834862 terminals, 12.3305 s elapsed
+progress 444288 / 6834862 terminals, 12.3682 s elapsed
+progress 478464 / 6834862 terminals, 12.4057 s elapsed
+progress 512640 / 6834862 terminals, 12.4411 s elapsed
+progress 546816 / 6834862 terminals, 12.4906 s elapsed
+progress 580992 / 6834862 terminals, 12.5381 s elapsed
+progress 615168 / 6834862 terminals, 12.5856 s elapsed
+progress 649344 / 6834862 terminals, 12.6242 s elapsed
+progress 683520 / 6834862 terminals, 12.6674 s elapsed
+progress 717696 / 6834862 terminals, 12.6994 s elapsed
+progress 751872 / 6834862 terminals, 12.7361 s elapsed
+progress 786048 / 6834862 terminals, 12.7715 s elapsed
+progress 820224 / 6834862 terminals, 12.8075 s elapsed
+progress 854400 / 6834862 terminals, 12.8494 s elapsed
+progress 888576 / 6834862 terminals, 12.8905 s elapsed
+progress 922752 / 6834862 terminals, 12.937 s elapsed
+progress 956928 / 6834862 terminals, 12.9811 s elapsed
+progress 991104 / 6834862 terminals, 13.0278 s elapsed
+progress 1025280 / 6834862 terminals, 13.0761 s elapsed
+progress 1059456 / 6834862 terminals, 13.1214 s elapsed
+progress 1093568 / 6834862 terminals, 13.1668 s elapsed
+progress 1127744 / 6834862 terminals, 13.2027 s elapsed
+progress 1161920 / 6834862 terminals, 13.2489 s elapsed
+progress 1196096 / 6834862 terminals, 13.2898 s elapsed
+progress 1230272 / 6834862 terminals, 13.3314 s elapsed
+progress 1264448 / 6834862 terminals, 13.4015 s elapsed
+progress 1298624 / 6834862 terminals, 13.445 s elapsed
+progress 1332800 / 6834862 terminals, 13.493 s elapsed
+progress 1366976 / 6834862 terminals, 13.551 s elapsed
+progress 1401152 / 6834862 terminals, 13.5943 s elapsed
+progress 1435328 / 6834862 terminals, 13.6451 s elapsed
+progress 1469504 / 6834862 terminals, 13.7012 s elapsed
+progress 1503680 / 6834862 terminals, 13.7374 s elapsed
+progress 1537856 / 6834862 terminals, 13.7755 s elapsed
+progress 1572032 / 6834862 terminals, 13.8226 s elapsed
+progress 1606208 / 6834862 terminals, 13.8601 s elapsed
+progress 1640384 / 6834862 terminals, 13.8999 s elapsed
+progress 1674560 / 6834862 terminals, 13.9503 s elapsed
+progress 1708736 / 6834862 terminals, 13.9895 s elapsed
+progress 1742912 / 6834862 terminals, 14.0279 s elapsed
+progress 1777088 / 6834862 terminals, 14.0833 s elapsed
+progress 1811264 / 6834862 terminals, 14.1273 s elapsed
+progress 1845440 / 6834862 terminals, 14.1693 s elapsed
+progress 1879616 / 6834862 terminals, 14.2296 s elapsed
+progress 1913792 / 6834862 terminals, 14.2785 s elapsed
+progress 1947968 / 6834862 terminals, 14.3214 s elapsed
+progress 1982144 / 6834862 terminals, 14.3746 s elapsed
+progress 2016320 / 6834862 terminals, 14.4284 s elapsed
+progress 2050496 / 6834862 terminals, 14.4809 s elapsed
+level 1 states 8 t=5.95e-05s
+level 2 states 70 t=0.0001426s
+level 3 states 845 t=0.0007448s
+level 4 states 14097 t=0.0079063s
+level 5 states 311385 t=0.33126s
+level 6 states 6761815 t=10.4681s
+progress 33856 / 6761815 terminals, 12.0503 s elapsed
+progress 67648 / 6761815 terminals, 12.0894 s elapsed
+progress 101440 / 6761815 terminals, 12.1478 s elapsed
+progress 135296 / 6761815 terminals, 12.1827 s elapsed
+progress 169088 / 6761815 terminals, 12.2154 s elapsed
+progress 202880 / 6761815 terminals, 12.2464 s elapsed
+progress 236672 / 6761815 terminals, 12.2941 s elapsed
+progress 270528 / 6761815 terminals, 12.345 s elapsed
+progress 304320 / 6761815 terminals, 12.4021 s elapsed
+progress 338112 / 6761815 terminals, 12.4423 s elapsed
+progress 371904 / 6761815 terminals, 12.483 s elapsed
+progress 405760 / 6761815 terminals, 12.5413 s elapsed
+progress 439552 / 6761815 terminals, 12.5802 s elapsed
+progress 473344 / 6761815 terminals, 12.6199 s elapsed
+progress 507136 / 6761815 terminals, 12.6569 s elapsed
+progress 540992 / 6761815 terminals, 12.7034 s elapsed
+progress 574784 / 6761815 terminals, 12.7569 s elapsed
+progress 608576 / 6761815 terminals, 12.7996 s elapsed
+progress 642432 / 6761815 terminals, 12.8421 s elapsed
+progress 676224 / 6761815 terminals, 12.8894 s elapsed
+progress 710016 / 6761815 terminals, 12.9221 s elapsed
+progress 743808 / 6761815 terminals, 12.9648 s elapsed
+progress 777664 / 6761815 terminals, 13.0062 s elapsed
+progress 811456 / 6761815 terminals, 13.0472 s elapsed
+progress 845248 / 6761815 terminals, 13.0887 s elapsed
+progress 879040 / 6761815 terminals, 13.1236 s elapsed
+progress 912896 / 6761815 terminals, 13.1638 s elapsed
+progress 946688 / 6761815 terminals, 13.2025 s elapsed
+progress 980480 / 6761815 terminals, 13.2547 s elapsed
+progress 1014272 / 6761815 terminals, 13.3007 s elapsed
+progress 1048128 / 6761815 terminals, 13.3462 s elapsed
+progress 1081920 / 6761815 terminals, 13.3917 s elapsed
+progress 1115712 / 6761815 terminals, 13.4292 s elapsed
+progress 1149568 / 6761815 terminals, 13.4822 s elapsed
+progress 1183360 / 6761815 terminals, 13.5265 s elapsed
+progress 1217152 / 6761815 terminals, 13.5758 s elapsed
+progress 1250944 / 6761815 terminals, 13.6469 s elapsed
+progress 1284800 / 6761815 terminals, 13.6933 s elapsed
+progress 1318592 / 6761815 terminals, 13.7544 s elapsed
+progress 1352384 / 6761815 terminals, 13.814 s elapsed
+progress 1386176 / 6761815 terminals, 13.8608 s elapsed
+progress 1420032 / 6761815 terminals, 13.9311 s elapsed
+progress 1453824 / 6761815 terminals, 13.9859 s elapsed
+progress 1487616 / 6761815 terminals, 14.024 s elapsed
+progress 1521408 / 6761815 terminals, 14.0727 s elapsed
+progress 1555264 / 6761815 terminals, 14.1308 s elapsed
+progress 1589056 / 6761815 terminals, 14.1696 s elapsed
+progress 1622848 / 6761815 terminals, 14.2133 s elapsed
+progress 1656704 / 6761815 terminals, 14.2627 s elapsed
+progress 1690496 / 6761815 terminals, 14.3014 s elapsed
+progress 1724288 / 6761815 terminals, 14.3507 s elapsed
+progress 1758080 / 6761815 terminals, 14.4163 s elapsed
+progress 1791936 / 6761815 terminals, 14.4611 s elapsed
+progress 1825728 / 6761815 terminals, 14.5114 s elapsed
+progress 1859520 / 6761815 terminals, 14.5801 s elapsed
+progress 1893312 / 6761815 terminals, 14.617 s elapsed
+progress 1927168 / 6761815 terminals, 14.6619 s elapsed
+progress 1960960 / 6761815 terminals, 14.7228 s elapsed
+progress 1994752 / 6761815 terminals, 14.7805 s elapsed
+progress 2028544 / 6761815 terminals, 14.845 s elapsed
+progress 2062400 / 6761815 terminals, 14.9477 s elapsed
+progress 2096192 / 6761815 terminals, 14.9927 s elapsed
+progress 2129984 / 6761815 terminals, 15.0521 s elapsed
+progress 2163776 / 6761815 terminals, 15.1242 s elapsed
+progress 2197632 / 6761815 terminals, 15.1884 s elapsed
+progress 2231424 / 6761815 terminals, 15.2379 s elapsed
+progress 2265216 / 6761815 terminals, 15.3004 s elapsed
+progress 2299072 / 6761815 terminals, 15.3798 s elapsed
+progress 2332864 / 6761815 terminals, 15.4361 s elapsed
+progress 2366656 / 6761815 terminals, 15.49 s elapsed
+progress 2400448 / 6761815 terminals, 15.5522 s elapsed
+progress 2434304 / 6761815 terminals, 15.6487 s elapsed
+progress 2468096 / 6761815 terminals, 15.752 s elapsed
+progress 2501888 / 6761815 terminals, 15.8661 s elapsed
+level 1 states 8 t=7.57e-05s
+level 2 states 70 t=0.0003497s
+level 3 states 845 t=0.0007958s
+level 4 states 14097 t=0.0107614s
+level 5 states 311385 t=0.384386s
+level 6 states 6834897 t=10.5337s
+level 1 states 8 t=0.0001724s
+level 2 states 70 t=0.0003264s
+level 3 states 845 t=0.0006988s
+level 4 states 14097 t=0.0070056s
+level 5 states 311385 t=0.310007s
+level 6 states 6834862 t=10.0592s
+progress 34176 / 6834862 terminals, 11.5286 s elapsed
+progress 68352 / 6834862 terminals, 11.5629 s elapsed
+progress 102528 / 6834862 terminals, 11.6081 s elapsed
+progress 136704 / 6834862 terminals, 11.6449 s elapsed
+progress 170880 / 6834862 terminals, 11.6821 s elapsed
+progress 205056 / 6834862 terminals, 11.7174 s elapsed
+progress 239232 / 6834862 terminals, 11.7623 s elapsed
+progress 273408 / 6834862 terminals, 11.8153 s elapsed
+progress 307584 / 6834862 terminals, 11.8832 s elapsed

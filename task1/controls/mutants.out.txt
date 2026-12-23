@@ -1,0 +1,18 @@
+INSTANCE mut_case1 NH=8 lim=1000000000000000000 starts=[3 5] targets=[17179869184 17179869187 17179869192 4503599627370496 18014398509481990 288230376151711747 288230376151711749] group_masks=[96 24 7] prune=strong G=536870913 high_conditions=hold bound_filter=1 dd=6 threads=8 all=0
+LEVELS states: 1 8 70 845 14097 311385 6834862 | with_hits: 0 0 0 0 0 10 1559 | pruned_by_growth: 4814382 | full_before_terminals: 0 | large_sets: 1567
+TERMINALS total=6834862 processed=6834862 with_hits=1559
+PHASE2 expansions=560995697 skipped_by_threshold=407976320 k1_case1=232771 k1_case2=46576 k1_case3=152740030 last_helper_calls=153019377 dead_by_groups=152659500 unforced=109 candidates=6322251 one_step_ok=58279 partial_hits=30754 full_hits=0 (early 0, case1 0, case2 0, case3 0)
+STATUS mut_case1 EXCLUDED (at most 8 helpers, i.e. at most 15 instructions) seconds=33.1664
+RESULT mut_case1 EXCLUDED
+INSTANCE mut_case2 NH=8 lim=1000000000000000000 starts=[3 5] targets=[25769803776 25769803781 25769803784 6755399441055744 6755399441055750 432345564227567619 720575940379279360] group_masks=[96 24 7] prune=strong G=657529897 high_conditions=hold bound_filter=1 dd=6 threads=8 all=0
+LEVELS states: 1 8 70 845 14097 311385 6761815 | with_hits: 0 0 0 0 0 0 161 | pruned_by_growth: 4967839 | full_before_terminals: 0 | large_sets: 161
+TERMINALS total=6761815 processed=6761815 with_hits=161
+PHASE2 expansions=555448879 skipped_by_threshold=406199179 k1_case1=26019 k1_case2=15591 k1_case3=149208090 last_helper_calls=149249700 dead_by_groups=149048991 unforced=174 candidates=3970203 one_step_ok=71695 partial_hits=41517 full_hits=0 (early 0, case1 0, case2 0, case3 0)
+STATUS mut_case2 EXCLUDED (at most 8 helpers, i.e. at most 15 instructions) seconds=36.8493
+RESULT mut_case2 EXCLUDED
+INSTANCE mut_case3 NH=8 lim=1000000000000000000 starts=[3 5] targets=[17179869184 17179869187 17179869192 4503599627370496 4503599628370479 288230376151711747 288230376151711749] group_masks=[96 24 7] prune=strong G=536870913 high_conditions=hold bound_filter=1 dd=6 threads=8 all=0
+LEVELS states: 1 8 70 845 14097 311385 6834862 | with_hits: 0 0 0 0 0 10 1559 | pruned_by_growth: 4814382 | full_before_terminals: 0 | large_sets: 1567
+TERMINALS total=6834862 processed=6834862 with_hits=1559
+PHASE2 expansions=560995697 skipped_by_threshold=407976320 k1_case1=232771 k1_case2=46555 k1_case3=152740051 last_helper_calls=153019377 dead_by_groups=152659503 unforced=109 candidates=6321972 one_step_ok=58279 partial_hits=30754 full_hits=0 (early 0, case1 0, case2 0, case3 0)
+STATUS mut_case3 EXCLUDED (at most 8 helpers, i.e. at most 15 instructions) seconds=35.3889
+RESULT mut_case3 EXCLUDED

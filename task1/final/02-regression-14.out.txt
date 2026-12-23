@@ -1,0 +1,6 @@
+INSTANCE 60bit_multi_target NH=7 lim=1000000000000000000 starts=[3 5] targets=[1000000007 1000000012 2000000014 1000000000039 1000000000044 288230376151711743 288230376151711746] group_masks=[96 24 7] prune=weak G=31623 high_conditions=not_used bound_filter=0 dd=6 threads=8 all=0
+LEVELS states: 1 8 70 845 14097 311216 6622729 | with_hits: 0 0 0 0 0 0 9 | pruned_by_growth: 5264540 | full_before_terminals: 0 | large_sets: 9
+TERMINALS total=6622729 processed=6622729 with_hits=9
+PHASE2 expansions=0 skipped_by_threshold=0 k1_case1=0 k1_case2=0 k1_case3=0 last_helper_calls=6622729 dead_by_groups=6622720 unforced=0 candidates=72 one_step_ok=0 partial_hits=0 full_hits=0 (early 0, case1 0, case2 0, case3 0)
+STATUS 60bit_multi_target EXCLUDED (at most 7 helpers, i.e. at most 14 instructions) seconds=16.2432
+RESULT 60bit_multi_target EXCLUDED

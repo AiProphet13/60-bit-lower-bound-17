@@ -1,0 +1,6 @@
+m05   KILLED               last helper: inverse form h = x / t dropped | forms: FAIL (95 problems); mixed: FAIL (8 problems)
+m06   KILLED               last helper: inverse form h = t * x dropped | forms: FAIL (113 problems); mixed: FAIL (8 problems)
+m25   KILLED               strong threshold G = Gh instead of min(Tmin, Gh) | forms: FAIL (1326 problems); mixed: FAIL (6 problems)
+m30   KILLED               level storage: a 9-value set goes into the 8-value key (now stopped by the size guard) | forms: FAIL (20487 problems); mixed: FAIL (17600 problems)
+m30b  KILLED               level storage: a 9-value set silently cut to 8 values (guard removed too) | forms: FAIL (1056 problems); mixed: PASS (0 disagreements)
+m00   PASSES (control ok)  no change (control: must pass) | forms: PASS (0 disagreements); mixed: PASS (0 disagreements)

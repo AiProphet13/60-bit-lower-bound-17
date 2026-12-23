@@ -1,0 +1,1 @@
+bench: 200 random instances lim=200 NH=3 nt=4 starts 3 5: wall=0.38s verdicts=[('EXCLUDED', 156), ('HIT', 44)]

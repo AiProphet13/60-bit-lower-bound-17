@@ -1,0 +1,7 @@
+plant_case1  case 1  targets present after 0..8 helpers: [0, 0, 0, 0, 0, 0, 1, 1, 7]
+plant_case2  case 2  targets present after 0..8 helpers: [0, 0, 0, 0, 0, 0, 0, 1, 7]
+plant_case3  case 3  targets present after 0..8 helpers: [0, 0, 0, 0, 0, 0, 0, 0, 7]
+mut_case1    mutant of plant_case1: target 18014398509481989 -> 18014398509481990; the planted helpers now reach 6 of 7 targets
+mut_case2    mutant of plant_case2: target 6755399441055749 -> 6755399441055750; the planted helpers now reach 6 of 7 targets
+mut_case3    mutant of plant_case3: target 4503599627370501 -> 4503599628370479; the planted helpers now reach 6 of 7 targets
+written: planted_instances.txt, mutant_instances.txt, planted_meta.json

@@ -1,0 +1,10 @@
+start 06:58:05
+planted_all case 1 rc=0
+planted_all case 2 rc=0
+planted_all case 3 rc=0
+06:59:50
+mutants rc=0
+07:01:35
+planted_first rc=0
+alt rc=0
+end 07:02:32

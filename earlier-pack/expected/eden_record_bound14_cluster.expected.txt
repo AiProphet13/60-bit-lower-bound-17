@@ -1,0 +1,8 @@
+status EXCLUDED
+states 1 8 70 845 14097 311216 6622729 
+leaves 6622729
+intersection 72
+first_hits 9
+full_hits 0
+pruned 5264540
+seconds 111.782

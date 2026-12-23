@@ -1,0 +1,1 @@
+{"total": 4171716, "fingerprint": 12901629084766335513, "nslices": 5, "solver_args": ["--prune", "nonsquare", "--require-strong", "--two-helper", "--threads", "6"], "level_building_s": 8.3}

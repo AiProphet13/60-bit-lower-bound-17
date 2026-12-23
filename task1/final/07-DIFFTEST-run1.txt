@@ -1,0 +1,54 @@
+base puzzles: 6000 (seed 20261223, kinds AABBCDEEET) plus 3 fixed
+oracle: rc 0, 8.3 s, 29284 verdicts {'EXCLUDED': 6329, 'HIT': 22955}
+oracle monotone in the budget: yes; bases skipped for an oracle timeout: 0
+solver instances: 11263 {'tight_yes': 5883, 'tight_no': 3562, 'loose_yes': 1698, 'never_no': 120}
+mode default_checkclose   rc 0,    2.1 s: agree 11263, DISAGREE 0
+mode weak                 rc 0,    2.1 s: agree 11263, DISAGREE 0
+mode none_nobound         rc 0,    2.1 s: agree 11263, DISAGREE 0
+mode all                  rc 0,    5.3 s: agree 11263, DISAGREE 0
+mode dd=NH-1, NH=2        rc 0,    0.4 s: agree 2063, DISAGREE 0
+mode dd=NH-1, NH=3        rc 0,    0.3 s: agree 800, DISAGREE 0
+mode dd=NH-1, NH=4        rc 0,    0.5 s: agree 301, DISAGREE 0
+coverage:
+   NH=0 tight_no                                                        1981
+   NH=0 tight_yes                                                       2321
+   NH=1 loose_yes                                                        711
+   NH=1 tight_no                                                        1105
+   NH=1 tight_yes                                                       1981
+   NH=2 loose_yes                                                        592
+   NH=2 tight_no                                                         366
+   NH=2 tight_yes                                                       1105
+   NH=3 loose_yes                                                        324
+   NH=3 tight_no                                                         110
+   NH=3 tight_yes                                                        366
+   NH=4 loose_yes                                                         71
+   NH=4 never_no                                                         120
+   NH=4 tight_yes                                                        110
+   group filter killed a last-helper call: loose_yes                      51
+   group filter killed a last-helper call: never_no                       69
+   group filter killed a last-helper call: tight_no                      317
+   group filter killed a last-helper call: tight_yes                     293
+   growth prune cut something: loose_yes                                  15
+   growth prune cut something: never_no                                    3
+   growth prune cut something: tight_no                                  434
+   growth prune cut something: tight_yes                                  87
+   strong prune active: loose_yes                                         56
+   strong prune active: never_no                                          10
+   strong prune active: tight_no                                         192
+   strong prune active: tight_yes                                        192
+   strong prune cut MORE than the weak one: loose_yes                      5
+   strong prune cut MORE than the weak one: never_no                       1
+   strong prune cut MORE than the weak one: tight_no                      24
+   strong prune cut MORE than the weak one: tight_yes                     16
+   tight_yes with 2 to 5 solution paths (count-all)                     1464
+   tight_yes with 6 or more solution paths (count-all)                  1055
+   tight_yes with exactly 1 solution paths (count-all)                  3364
+   unforced last helper (full enumeration): loose_yes                    414
+   unforced last helper (full enumeration): never_no                      76
+   unforced last helper (full enumeration): tight_no                     526
+   unforced last helper (full enumeration): tight_yes                   1762
+   value sets of 9 or more values at the levels: loose_yes                 9
+   fixed gap05: gap05_nh0 oracle EXCLUDED, gap05_nh1 oracle HIT
+   fixed gap06: gap06_nh0 oracle EXCLUDED, gap06_nh1 oracle HIT, gap06_nh2 oracle HIT
+   fixed gap25: gap25_nh1 oracle EXCLUDED, gap25_nh2 oracle HIT, gap25_nh3 oracle HIT
+DIFFTEST: PASS (0 disagreements)

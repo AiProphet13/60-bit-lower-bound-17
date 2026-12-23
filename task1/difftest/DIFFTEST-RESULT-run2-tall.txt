@@ -1,0 +1,44 @@
+base puzzles: 8000 (seed 4242)
+oracle: rc 0, 6.4 s, 38719 verdicts {'EXCLUDED': 10652, 'HIT': 28067}
+oracle monotone in the budget: yes
+solver instances: 15899 {'tight_yes': 8000, 'tight_no': 5658, 'loose_yes': 2241}
+mode default_checkclose   rc 0,    1.7 s: agree 15899, DISAGREE 0
+mode weak                 rc 0,    1.6 s: agree 15899, DISAGREE 0
+mode none_nobound         rc 0,    1.7 s: agree 15899, DISAGREE 0
+mode all                  rc 0,    6.3 s: agree 15899, DISAGREE 0
+mode dd=NH-1, NH=2        rc 0,    0.4 s: agree 3827, DISAGREE 0
+mode dd=NH-1, NH=3        rc 0,    0.4 s: agree 1920, DISAGREE 0
+mode dd=NH-1, NH=4        rc 0,    0.4 s: agree 550, DISAGREE 0
+coverage:
+   NH=0 tight_no                                                        2253
+   NH=0 tight_yes                                                       2342
+   NH=1 loose_yes                                                        691
+   NH=1 tight_no                                                        2063
+   NH=1 tight_yes                                                       2253
+   NH=2 loose_yes                                                        669
+   NH=2 tight_no                                                        1095
+   NH=2 tight_yes                                                       2063
+   NH=3 loose_yes                                                        578
+   NH=3 tight_no                                                         247
+   NH=3 tight_yes                                                       1095
+   NH=4 loose_yes                                                        303
+   NH=4 tight_yes                                                        247
+   group filter killed a last-helper call: loose_yes                     218
+   group filter killed a last-helper call: tight_no                      893
+   group filter killed a last-helper call: tight_yes                     943
+   growth prune cut something: loose_yes                                 143
+   growth prune cut something: tight_no                                 2295
+   growth prune cut something: tight_yes                                 800
+   strong prune active: loose_yes                                        110
+   strong prune active: tight_no                                         356
+   strong prune active: tight_yes                                        356
+   strong prune cut MORE than the weak one: loose_yes                     18
+   strong prune cut MORE than the weak one: tight_no                      92
+   strong prune cut MORE than the weak one: tight_yes                     77
+   tight_yes with 2 to 5 solution paths (count-all)                     2152
+   tight_yes with 6 or more solution paths (count-all)                  1116
+   tight_yes with exactly 1 solution paths (count-all)                  4732
+   unforced last helper (full enumeration): loose_yes                    868
+   unforced last helper (full enumeration): tight_no                    1200
+   unforced last helper (full enumeration): tight_yes                   3161
+DIFFTEST: PASS (0 disagreements)

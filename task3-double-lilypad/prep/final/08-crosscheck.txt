@@ -1,0 +1,17 @@
+start 08:12:59
+a1_strong_dd6_weighted rc=0 STATUS 60bit_multi_target EXCLUDED (at most 8 helpers, i.e. at most 15 instructions) seconds=49.6149
+a2_strong_dd5 rc=0 STATUS 60bit_multi_target EXCLUDED (at most 8 helpers, i.e. at most 15 instructions) seconds=66.9023
+A compare rc=0 WEIGHTED CROSS-CHECK: PASS (27 quantities compared, 0 different)
+b1_ns_two_dd6_weighted rc=0 STATUS 60bit_multi_target EXCLUDED (at most 8 helpers, i.e. at most 15 instructions) seconds=16.8007
+b2_ns_two_dd5 rc=0 STATUS 60bit_multi_target EXCLUDED (at most 8 helpers, i.e. at most 15 instructions) seconds=14.6325
+B compare rc=0 WEIGHTED CROSS-CHECK: PASS (27 quantities compared, 0 different)
+c1_ns_two_dd5_weighted rc=0 STATUS 60bit_multi_target EXCLUDED (at most 8 helpers, i.e. at most 15 instructions) seconds=15.0079
+c2_ns_two_dd4 rc=0 STATUS 60bit_multi_target EXCLUDED (at most 8 helpers, i.e. at most 15 instructions) seconds=23.9392
+C compare rc=0 WEIGHTED CROSS-CHECK: PASS (29 quantities compared, 0 different)
+d1_ns_dd6_weighted rc=0 STATUS 60bit_multi_target EXCLUDED (at most 8 helpers, i.e. at most 15 instructions) seconds=29.821
+d2_ns_dd5 rc=0 STATUS 60bit_multi_target EXCLUDED (at most 8 helpers, i.e. at most 15 instructions) seconds=36.377
+D compare rc=0 WEIGHTED CROSS-CHECK: PASS (27 quantities compared, 0 different)
+e1_none_two_dd6_weighted rc=0 STATUS 60bit_multi_target EXCLUDED (at most 8 helpers, i.e. at most 15 instructions) seconds=25.8259
+e2_none_two_dd5 rc=0 STATUS 60bit_multi_target EXCLUDED (at most 8 helpers, i.e. at most 15 instructions) seconds=18.6874
+E compare rc=0 WEIGHTED CROSS-CHECK: PASS (27 quantities compared, 0 different)
+end 08:17:59

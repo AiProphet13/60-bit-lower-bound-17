@@ -1,0 +1,3 @@
+p9_path2a   planted 16-instruction set: merged result HIT; program in slice_000.out.txt replayed here: 16 instructions, 9 helpers, all 7 targets  => OK
+p9m_path2a  mutant (target 997002999000000000 -> 997002999000999978): merged result EXCLUDED; 8649814 of 8649814 stored sets processed in 6 slices; 57.0 min; peak memory 1.86 GiB  => OK
+REHEARSAL: PASS

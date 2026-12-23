@@ -1,0 +1,7 @@
+PASS control: planted set, expect EXCLUDED           2 sets: {'EXCLUDED': 2}
+PASS control: planted set, expect HIT                5 sets: {'HIT': 5}
+PASS real targets, random set                      220 sets: {'EXCLUDED': 220}
+PASS real targets, structured set                   18 sets: {'EXCLUDED': 18}
+sets with real targets whose largest value is at least 660562 (the S1 bound for one helper left): 58 of 238
+oracle: exit code 0, 845 s on one thread, question per set: all targets with at most 3 more helpers, values up to 10^18
+ORACLE SPOT CHECK AT 16 INSTRUCTIONS: PASS

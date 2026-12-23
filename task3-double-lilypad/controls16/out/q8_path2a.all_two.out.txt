@@ -1,0 +1,12 @@
+INSTANCE q8_path2a NH=8 lim=1000000000000000000 starts=[3 5] targets=[998000000992 998000001000 998000001001 998001999000 998001999025 997002999000000000 997002999000000125] group_masks=[96 24 7] prune=nonsquare G=998500376 high_conditions=hold Gns=999000 nonsquare=strong two_helper=1 pairs=8 bound_filter=1 dd=6 threads=6 all=1
+LEVELS states: 1 8 70 845 14097 293256 3923139 | with_hits: 0 0 0 0 0 0 4 | pruned_by_growth: 10400252 | full_before_terminals: 0 | large_sets: 4 | generated: 0 8 98 1362 25115 606626 17723611 | pruned_at: 0 0 0 0 0 49943 10350309
+TERMINALS total=3923139 processed=3923139 with_hits=4 range=0-3923139 fingerprint=6988235057449223250
+PHASE2 expansions=1059 skipped_by_threshold=0 k1_case1=592 k1_case2=398 k1_case3=7931 last_helper_calls=8921 dead_by_groups=2 unforced=516 candidates=122114 one_step_ok=112381 partial_hits=10995 full_hits=7 (early 0, case1 0, case2 4, case3 3)
+DEPTHS depth7_generated=1059 depth7_skipped=0 prelast_states_with_hit=4 terminals_with_hit=4
+TWOHELPER collapsed=3923130 not_collapsed=9 path1_tried=1063 path2a_tried=6799 path2b_candidates=68685122 path2b_alpha_tried=0 path2b_beta_tried=45410 hits_path1=4 hits_path2a=3 hits_path2b_alpha=0 hits_path2b_beta=0
+COUNTERS last_helper_calls=8921 dead_by_groups=2 unforced=516 candidates=122114 one_step_ok=112381 partial_hits=10995 k1_case1=592 k1_case2=398 k1_case3=7931 full_early=0 full_case1=0 full_case2=4 full_case3=3 collapsed=3923130 not_collapsed=9 path1_tried=1063 path2a_tried=6799 path2b_candidates=68685122 path2b_alpha_tried=0 path2b_beta_tried=45410 hits_path1=4 hits_path2a=3 hits_path2b_alpha=0 hits_path2b_beta=0 prelast_states_with_hit=4 depth7_generated=1059 depth7_skipped=0
+WITNESS case=3 helpers=8 : 1 8 25 125 999 1000 999000 998001000000
+WITNESS case=3 helpers=8 : 1 8 25 125 1000 999000 1000000 998001000000
+WITNESS case=3 helpers=8 : 8 9 25 125 1000 999000 1000000 998001000000
+STATUS q8_path2a HIT (at most 8 helpers, i.e. at most 15 instructions) seconds=24.2934
+RESULT q8_path2a HIT

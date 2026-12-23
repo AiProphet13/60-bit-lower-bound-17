@@ -1,0 +1,6 @@
+09:55:36 slice 1 of 6 (terminals 0..1447405): rc 0, 186 s, peak 1.49 GiB, DONE
+10:01:00 slice 2 of 6 (terminals 1447405..2894811): rc 0, 325 s, peak 1.73 GiB, DONE
+10:07:55 slice 3 of 6 (terminals 2894811..4342217): rc 0, 415 s, peak 1.80 GiB, DONE
+10:17:48 slice 4 of 6 (terminals 4342217..5789622): rc 0, 593 s, peak 1.51 GiB, DONE
+10:30:03 slice 5 of 6 (terminals 5789622..7237028): rc 0, 735 s, peak 1.57 GiB, DONE
+10:51:34 slice 6 of 6 (terminals 7237028..8684434): rc 0, 1291 s, peak 1.83 GiB, DONE

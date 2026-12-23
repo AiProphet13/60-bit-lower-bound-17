@@ -1,0 +1,6 @@
+start 11:19:33
+planted rc=10
+11:19:33
+mutant rc=0
+end 11:50:15
+check rc=0

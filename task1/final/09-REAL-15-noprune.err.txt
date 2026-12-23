@@ -1,0 +1,11 @@
+level 1 states 8 t=0.0002052s
+level 2 states 70 t=0.0003818s
+level 3 states 845 t=0.0007199s
+level 4 states 14097 t=0.0054628s
+level 5 states 311629 t=0.240039s
+level 6 states 8760038 t=11.7479s
+terminals 0 / 8760038 t=12.8731s
+terminals 2097152 / 8760038 t=25.0474s
+terminals 3145728 / 8760038 t=31.5859s
+terminals 8388608 / 8760038 t=68.3968s
+rc=0

@@ -1,0 +1,21 @@
+PASS fresh run, 3 slices                                                                    exit 0, EXCLUDED
+PASS same command again: nothing re-run, same verdict                                       exit 0, MERGED RESULT: EXCLUDED
+PASS folder re-used with other solver arguments: refused, no verdict left standing          exit 1, (no MERGED.txt)
+PASS the same with python -O and PYTHONOPTIMIZE=1 (asserts off): still refused              exit 1, (no MERGED.txt)
+PASS slice count changed: refused                                                           exit 1, (no MERGED.txt)
+PASS plan.json deleted, other arguments: refused (slice files without a plan)               exit 1, (no MERGED.txt)
+PASS one slice output edited by one byte: not accepted, re-run, then EXCLUDED               exit 0, MERGED RESULT: EXCLUDED
+PASS slice output cut inside the RESULT line: re-run, no crash                              exit 0, MERGED RESULT: EXCLUDED
+PASS meta.json says the solver failed: slice re-run                                         exit 0, MERGED RESULT: EXCLUDED
+PASS meta.json missing: slice re-run                                                        exit 0, MERGED RESULT: EXCLUDED
+PASS a slice made with other settings (same range, same fingerprint, valid hash) dropped in: re-run exit 0, MERGED RESULT: EXCLUDED
+PASS the plan names another program build: refused                                          exit 1, (no MERGED.txt)
+PASS --pilot smuggled into the solver arguments: refused                                    exit 1, (no MERGED.txt)
+PASS --only-terminal smuggled into the solver arguments: refused                            exit 1, (no MERGED.txt)
+PASS --range smuggled into the solver arguments: refused                                    exit 1, (no MERGED.txt)
+PASS a failing later call leaves no older EXCLUDED standing                                 exit 1, (no MERGED.txt)
+PASS one slice only                                                                         exit 0, MERGED RESULT: EXCLUDED
+PASS zero slices: refused                                                                   exit 1, (no MERGED.txt)
+PASS a file with two puzzles: refused (no verdict for 'the first puzzle only')              exit 1, (no MERGED.txt)
+PASS a puzzle that HAS a program: HIT, exit code 10, never EXCLUDED                         exit 10, MERGED RESULT: HIT (see slice_000.out.txt for the witness program)
+DRIVER SELF-TEST: PASS

@@ -1,0 +1,11 @@
+plant_case1  planned case 1: result HIT, full hits [120, 0, 116, 4, 0] (total, early, case1, case2, case3), planted helper set listed with case 1: True  => OK
+plant_case2  planned case 2: result HIT, full hits [151, 0, 118, 33, 0] (total, early, case1, case2, case3), planted helper set listed with case 2: True  => OK
+plant_case3  planned case 3: result HIT, full hits [32554, 0, 24742, 7719, 93] (total, early, case1, case2, case3), planted helper set listed with case 3: True  => OK
+mut_case1    (one target changed: 18014398509481989 -> 18014398509481990): result EXCLUDED  => OK
+mut_case2    (one target changed: 6755399441055749 -> 6755399441055750): result EXCLUDED  => OK
+mut_case3    (one target changed: 4503599627370501 -> 4503599628370479): result EXCLUDED  => OK
+plant_case1  printed program replayed here: 15 instructions, 8 helpers, all 7 targets: True  => OK
+plant_case2  printed program replayed here: 15 instructions, 8 helpers, all 7 targets: True  => OK
+plant_case3  printed program replayed here: 15 instructions, 8 helpers, all 7 targets: True  => OK
+alt_case3    printed program replayed here: 15 instructions, 8 helpers, all 7 targets: True  => OK
+TEETH CHECK: PASS

@@ -1,0 +1,14 @@
+INSTANCE q8_path1 NH=8 lim=1000000000000000000 starts=[3 5] targets=[8589934592 8589934595 8589934600 144115188075855867 144115188075855869 288230376151711747 288230376151711749] group_masks=[96 24 7] prune=nonsquare G=536870913 high_conditions=hold Gns=660562 nonsquare=strong two_helper=1 pairs=8 bound_filter=1 dd=6 threads=6 all=1
+LEVELS states: 1 8 70 845 14097 297358 4173191 | with_hits: 0 0 0 0 0 25 3339 | pruned_by_growth: 10078878 | full_before_terminals: 0 | large_sets: 3364 | generated: 0 8 98 1362 25115 606626 17919965 | pruned_at: 0 0 0 0 0 39570 10039308
+TERMINALS total=4173191 processed=1 with_hits=3339 range=0-4173191 fingerprint=9417916435378136998
+PHASE2 expansions=0 skipped_by_threshold=0 k1_case1=0 k1_case2=8 k1_case3=0 last_helper_calls=8 dead_by_groups=0 unforced=0 candidates=97 one_step_ok=7 partial_hits=7 full_hits=5 (early 0, case1 0, case2 5, case3 0)
+DEPTHS depth7_generated=0 depth7_skipped=0 prelast_states_with_hit=1 terminals_with_hit=1
+TWOHELPER collapsed=1 not_collapsed=0 path1_tried=8 path2a_tried=0 path2b_candidates=31 path2b_alpha_tried=0 path2b_beta_tried=4 hits_path1=3 hits_path2a=0 hits_path2b_alpha=0 hits_path2b_beta=2
+COUNTERS last_helper_calls=8 dead_by_groups=0 unforced=0 candidates=97 one_step_ok=7 partial_hits=7 k1_case1=0 k1_case2=8 k1_case3=0 full_early=0 full_case1=0 full_case2=5 full_case3=0 collapsed=1 not_collapsed=0 path1_tried=8 path2a_tried=0 path2b_candidates=31 path2b_alpha_tried=0 path2b_beta_tried=4 hits_path1=3 hits_path2a=0 hits_path2b_alpha=0 hits_path2b_beta=2 prelast_states_with_hit=1 depth7_generated=0 depth7_skipped=0
+WITNESS case=2 helpers=8 : 8 64 4096 16777216 281474976710656 18014398509481984 144115188075855872 144115188075855880
+WITNESS case=2 helpers=8 : 8 64 4096 16777216 281474976710656 18014398509481984 144115188075855872 288230376151711744
+WITNESS case=2 helpers=8 : 8 64 4096 16777216 281474976710656 18014398509481984 144115188075855872 432345564227567616
+WITNESS case=2 helpers=8 : 8 64 4096 16777216 281474976710656 18014398509481984 144115188075855872 144115188075855880
+WITNESS case=2 helpers=8 : 8 64 4096 16777216 281474976710656 18014398509481984 144115188075855872 432345564227567616
+STATUS q8_path1 HIT (at most 8 helpers, i.e. at most 15 instructions) seconds=7.67928
+RESULT q8_path1 HIT range=0-4173191 of=4173191 processed=1 full_hits=5 fingerprint=9417916435378136998

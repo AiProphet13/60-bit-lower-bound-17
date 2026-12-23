@@ -1,0 +1,21 @@
+{
+ "total": 8684434,
+ "fingerprint": 10170580825471857338,
+ "nslices": 6,
+ "solver_args": [
+  "--nh",
+  "9",
+  "--dd",
+  "6",
+  "--require-strong",
+  "--threads",
+  "6",
+  "--prune",
+  "nonsquare",
+  "--two-helper"
+ ],
+ "exe_sha256": "c9afb015bf3076e9d580b377db65b4cb7282ac84f429839e270523af3207b3aa",
+ "instance": "INSTANCE 60bit_multi_target NH=9 lim=1000000000000000000 starts=[3 5] targets=[1000000007 1000000012 2000000014 1000000000039 1000000000044 288230376151711743 288230376151711746] group_masks=[96 24 7] prune=nonsquare G=536870912 high_conditions=hold Gns=660562 nonsquare=strong two_helper=1 pairs=8 bound_filter=1 dd=6 all=0",
+ "levels": "LEVELS states: 1 8 70 845 14097 311629 8684434 | with_hits: 0 0 0 0 0 0 9 | pruned_by_growth: 260613 | full_before_terminals: 0 | large_sets: 9 | generated: 0 8 98 1362 25115 606626 18532359 | pruned_at: 0 0 0 0 0 0 260613",
+ "level_building_s": 14.9
+}

@@ -1,0 +1,224 @@
+RUN FOLDER <task3-double-lilypad>\prep\final\09-slices-nh8
+OK   plan.json readable with integer total/nslices/fingerprint : total=4171716 nslices=5 fingerprint=12901629084766335513
+OK   plan.json total > 0
+OK   plan.json nslices >= 1
+OK   plan.json nslices <= total
+OK   plan.json solver_args is a list of strings
+OK   plan.json solver_args has no partial-processing option
+OK   no unexpected slice_* file names
+OK   slice indices are exactly 0..4 : found [0, 1, 2, 3, 4]
+OK   slice_000.out.txt present
+OK   slice_000.err.txt present
+OK   slice_000.meta.json present
+OK   slice_001.out.txt present
+OK   slice_001.err.txt present
+OK   slice_001.meta.json present
+OK   slice_002.out.txt present
+OK   slice_002.err.txt present
+OK   slice_002.meta.json present
+OK   slice_003.out.txt present
+OK   slice_003.err.txt present
+OK   slice_003.meta.json present
+OK   slice_004.out.txt present
+OK   slice_004.err.txt present
+OK   slice_004.meta.json present
+OK   plan.out.txt only known line kinds (no WITNESS/PROGRAM/other)
+OK   plan.out.txt exactly one INSTANCE line : found 1
+OK   plan.out.txt exactly one LEVELS line : found 1
+OK   plan.out.txt exactly one TERMINALS line : found 1
+OK   plan.out.txt exactly one PHASE2 line : found 1
+OK   plan.out.txt exactly one DEPTHS line : found 1
+OK   plan.out.txt exactly one COUNTERS line : found 1
+OK   plan.out.txt exactly one STATUS line : found 1
+OK   plan.out.txt exactly one RESULT line : found 1
+OK   plan.out.txt RESULT is the last line
+OK   plan.out.txt present and well formed
+OK   plan.out.txt TERMINALS total/fingerprint equal plan.json : total=4171716 fingerprint=12901629084766335513
+OK   slice_000 only known line kinds (no WITNESS/PROGRAM/other)
+OK   slice_000 exactly one INSTANCE line : found 1
+OK   slice_000 exactly one LEVELS line : found 1
+OK   slice_000 exactly one TERMINALS line : found 1
+OK   slice_000 exactly one PHASE2 line : found 1
+OK   slice_000 exactly one DEPTHS line : found 1
+OK   slice_000 exactly one COUNTERS line : found 1
+OK   slice_000 exactly one STATUS line : found 1
+OK   slice_000 exactly one RESULT line : found 1
+OK   slice_000 RESULT is the last line
+OK   slice_000 RESULT is PARTIAL_NO_CLAIM
+OK   slice_000 RESULT full_hits=0 : full_hits=0
+OK   slice_000 RESULT range is 0-834343 : range=0-834343
+OK   slice_000 RESULT of=N : of=4171716 N=4171716
+OK   slice_000 RESULT processed = B-A = 834343 : processed=834343
+OK   slice_000 RESULT fingerprint equals plan.json : fingerprint=12901629084766335513
+OK   slice_000 TERMINALS agrees with RESULT (total, processed, range, fingerprint) : TERMINALS total=4171716 processed=834343 range=0-834343 fingerprint=12901629084766335513
+OK   slice_000 TERMINALS total=N, processed=B-A, range=A-B, fingerprint=plan : total=4171716 processed=834343 range=0-834343 fingerprint=12901629084766335513
+OK   slice_000 STATUS is PARTIAL_NO_CLAIM : STATUS 60bit_multi_target PARTIAL_NO_CLAIM (at most 8 helpers, i.e. at most 15 i
+OK   slice_000 INSTANCE has exactly one threads= field
+OK   slice_000 INSTANCE identical to plan.out.txt (apart from threads=)
+OK   slice_000 LEVELS identical to plan.out.txt
+OK   slice_000 instance id the same in INSTANCE/STATUS/RESULT
+OK   slice_000 LEVELS last 'states' number equals N
+OK   slice_000 INSTANCE NH=8 as expected
+OK   slice_000 TWOHELPER line present exactly when two_helper=1
+OK   slice_000 PHASE2 full_hits=0 : full_hits=0
+OK   slice_000 PHASE2 (early, case1, case2, case3) all 0
+OK   slice_000 COUNTERS all values are integers
+OK   slice_000 COUNTERS four full_* counters are 0 : full_early=0 full_case1=0 full_case2=0 full_case3=0
+OK   slice_000 COUNTERS hits_path* are 0
+OK   slice_000 COUNTERS agree with PHASE2/DEPTHS/TWOHELPER on shared keys
+OK   slice_000 COUNTERS has the same keys as slice_000
+INFO slice_000 collapsed+not_collapsed=834343 processed=834343
+OK   slice_000.err.txt has no FAIL/STOP line
+OK   slice_000.meta.json rc is 0 : rc=0
+OK   slice_001 only known line kinds (no WITNESS/PROGRAM/other)
+OK   slice_001 exactly one INSTANCE line : found 1
+OK   slice_001 exactly one LEVELS line : found 1
+OK   slice_001 exactly one TERMINALS line : found 1
+OK   slice_001 exactly one PHASE2 line : found 1
+OK   slice_001 exactly one DEPTHS line : found 1
+OK   slice_001 exactly one COUNTERS line : found 1
+OK   slice_001 exactly one STATUS line : found 1
+OK   slice_001 exactly one RESULT line : found 1
+OK   slice_001 RESULT is the last line
+OK   slice_001 RESULT is PARTIAL_NO_CLAIM
+OK   slice_001 RESULT full_hits=0 : full_hits=0
+OK   slice_001 RESULT range is 834343-1668686 : range=834343-1668686
+OK   slice_001 RESULT of=N : of=4171716 N=4171716
+OK   slice_001 RESULT processed = B-A = 834343 : processed=834343
+OK   slice_001 RESULT fingerprint equals plan.json : fingerprint=12901629084766335513
+OK   slice_001 TERMINALS agrees with RESULT (total, processed, range, fingerprint) : TERMINALS total=4171716 processed=834343 range=834343-1668686 fingerprint=12901629084766335513
+OK   slice_001 TERMINALS total=N, processed=B-A, range=A-B, fingerprint=plan : total=4171716 processed=834343 range=834343-1668686 fingerprint=12901629084766335513
+OK   slice_001 STATUS is PARTIAL_NO_CLAIM : STATUS 60bit_multi_target PARTIAL_NO_CLAIM (at most 8 helpers, i.e. at most 15 i
+OK   slice_001 INSTANCE has exactly one threads= field
+OK   slice_001 INSTANCE identical to plan.out.txt (apart from threads=)
+OK   slice_001 LEVELS identical to plan.out.txt
+OK   slice_001 instance id the same in INSTANCE/STATUS/RESULT
+OK   slice_001 LEVELS last 'states' number equals N
+OK   slice_001 INSTANCE NH=8 as expected
+OK   slice_001 TWOHELPER line present exactly when two_helper=1
+OK   slice_001 PHASE2 full_hits=0 : full_hits=0
+OK   slice_001 PHASE2 (early, case1, case2, case3) all 0
+OK   slice_001 COUNTERS all values are integers
+OK   slice_001 COUNTERS four full_* counters are 0 : full_early=0 full_case1=0 full_case2=0 full_case3=0
+OK   slice_001 COUNTERS hits_path* are 0
+OK   slice_001 COUNTERS agree with PHASE2/DEPTHS/TWOHELPER on shared keys
+OK   slice_001 COUNTERS has the same keys as slice_000
+INFO slice_001 collapsed+not_collapsed=834343 processed=834343
+OK   slice_001.err.txt has no FAIL/STOP line
+OK   slice_001.meta.json rc is 0 : rc=0
+OK   slice_002 only known line kinds (no WITNESS/PROGRAM/other)
+OK   slice_002 exactly one INSTANCE line : found 1
+OK   slice_002 exactly one LEVELS line : found 1
+OK   slice_002 exactly one TERMINALS line : found 1
+OK   slice_002 exactly one PHASE2 line : found 1
+OK   slice_002 exactly one DEPTHS line : found 1
+OK   slice_002 exactly one COUNTERS line : found 1
+OK   slice_002 exactly one STATUS line : found 1
+OK   slice_002 exactly one RESULT line : found 1
+OK   slice_002 RESULT is the last line
+OK   slice_002 RESULT is PARTIAL_NO_CLAIM
+OK   slice_002 RESULT full_hits=0 : full_hits=0
+OK   slice_002 RESULT range is 1668686-2503029 : range=1668686-2503029
+OK   slice_002 RESULT of=N : of=4171716 N=4171716
+OK   slice_002 RESULT processed = B-A = 834343 : processed=834343
+OK   slice_002 RESULT fingerprint equals plan.json : fingerprint=12901629084766335513
+OK   slice_002 TERMINALS agrees with RESULT (total, processed, range, fingerprint) : TERMINALS total=4171716 processed=834343 range=1668686-2503029 fingerprint=12901629084766335513
+OK   slice_002 TERMINALS total=N, processed=B-A, range=A-B, fingerprint=plan : total=4171716 processed=834343 range=1668686-2503029 fingerprint=12901629084766335513
+OK   slice_002 STATUS is PARTIAL_NO_CLAIM : STATUS 60bit_multi_target PARTIAL_NO_CLAIM (at most 8 helpers, i.e. at most 15 i
+OK   slice_002 INSTANCE has exactly one threads= field
+OK   slice_002 INSTANCE identical to plan.out.txt (apart from threads=)
+OK   slice_002 LEVELS identical to plan.out.txt
+OK   slice_002 instance id the same in INSTANCE/STATUS/RESULT
+OK   slice_002 LEVELS last 'states' number equals N
+OK   slice_002 INSTANCE NH=8 as expected
+OK   slice_002 TWOHELPER line present exactly when two_helper=1
+OK   slice_002 PHASE2 full_hits=0 : full_hits=0
+OK   slice_002 PHASE2 (early, case1, case2, case3) all 0
+OK   slice_002 COUNTERS all values are integers
+OK   slice_002 COUNTERS four full_* counters are 0 : full_early=0 full_case1=0 full_case2=0 full_case3=0
+OK   slice_002 COUNTERS hits_path* are 0
+OK   slice_002 COUNTERS agree with PHASE2/DEPTHS/TWOHELPER on shared keys
+OK   slice_002 COUNTERS has the same keys as slice_000
+INFO slice_002 collapsed+not_collapsed=834343 processed=834343
+OK   slice_002.err.txt has no FAIL/STOP line
+OK   slice_002.meta.json rc is 0 : rc=0
+OK   slice_003 only known line kinds (no WITNESS/PROGRAM/other)
+OK   slice_003 exactly one INSTANCE line : found 1
+OK   slice_003 exactly one LEVELS line : found 1
+OK   slice_003 exactly one TERMINALS line : found 1
+OK   slice_003 exactly one PHASE2 line : found 1
+OK   slice_003 exactly one DEPTHS line : found 1
+OK   slice_003 exactly one COUNTERS line : found 1
+OK   slice_003 exactly one STATUS line : found 1
+OK   slice_003 exactly one RESULT line : found 1
+OK   slice_003 RESULT is the last line
+OK   slice_003 RESULT is PARTIAL_NO_CLAIM
+OK   slice_003 RESULT full_hits=0 : full_hits=0
+OK   slice_003 RESULT range is 2503029-3337372 : range=2503029-3337372
+OK   slice_003 RESULT of=N : of=4171716 N=4171716
+OK   slice_003 RESULT processed = B-A = 834343 : processed=834343
+OK   slice_003 RESULT fingerprint equals plan.json : fingerprint=12901629084766335513
+OK   slice_003 TERMINALS agrees with RESULT (total, processed, range, fingerprint) : TERMINALS total=4171716 processed=834343 range=2503029-3337372 fingerprint=12901629084766335513
+OK   slice_003 TERMINALS total=N, processed=B-A, range=A-B, fingerprint=plan : total=4171716 processed=834343 range=2503029-3337372 fingerprint=12901629084766335513
+OK   slice_003 STATUS is PARTIAL_NO_CLAIM : STATUS 60bit_multi_target PARTIAL_NO_CLAIM (at most 8 helpers, i.e. at most 15 i
+OK   slice_003 INSTANCE has exactly one threads= field
+OK   slice_003 INSTANCE identical to plan.out.txt (apart from threads=)
+OK   slice_003 LEVELS identical to plan.out.txt
+OK   slice_003 instance id the same in INSTANCE/STATUS/RESULT
+OK   slice_003 LEVELS last 'states' number equals N
+OK   slice_003 INSTANCE NH=8 as expected
+OK   slice_003 TWOHELPER line present exactly when two_helper=1
+OK   slice_003 PHASE2 full_hits=0 : full_hits=0
+OK   slice_003 PHASE2 (early, case1, case2, case3) all 0
+OK   slice_003 COUNTERS all values are integers
+OK   slice_003 COUNTERS four full_* counters are 0 : full_early=0 full_case1=0 full_case2=0 full_case3=0
+OK   slice_003 COUNTERS hits_path* are 0
+OK   slice_003 COUNTERS agree with PHASE2/DEPTHS/TWOHELPER on shared keys
+OK   slice_003 COUNTERS has the same keys as slice_000
+INFO slice_003 collapsed+not_collapsed=834343 processed=834343
+OK   slice_003.err.txt has no FAIL/STOP line
+OK   slice_003.meta.json rc is 0 : rc=0
+OK   slice_004 only known line kinds (no WITNESS/PROGRAM/other)
+OK   slice_004 exactly one INSTANCE line : found 1
+OK   slice_004 exactly one LEVELS line : found 1
+OK   slice_004 exactly one TERMINALS line : found 1
+OK   slice_004 exactly one PHASE2 line : found 1
+OK   slice_004 exactly one DEPTHS line : found 1
+OK   slice_004 exactly one COUNTERS line : found 1
+OK   slice_004 exactly one STATUS line : found 1
+OK   slice_004 exactly one RESULT line : found 1
+OK   slice_004 RESULT is the last line
+OK   slice_004 RESULT is PARTIAL_NO_CLAIM
+OK   slice_004 RESULT full_hits=0 : full_hits=0
+OK   slice_004 RESULT range is 3337372-4171716 : range=3337372-4171716
+OK   slice_004 RESULT of=N : of=4171716 N=4171716
+OK   slice_004 RESULT processed = B-A = 834344 : processed=834344
+OK   slice_004 RESULT fingerprint equals plan.json : fingerprint=12901629084766335513
+OK   slice_004 TERMINALS agrees with RESULT (total, processed, range, fingerprint) : TERMINALS total=4171716 processed=834344 range=3337372-4171716 fingerprint=12901629084766335513
+OK   slice_004 TERMINALS total=N, processed=B-A, range=A-B, fingerprint=plan : total=4171716 processed=834344 range=3337372-4171716 fingerprint=12901629084766335513
+OK   slice_004 STATUS is PARTIAL_NO_CLAIM : STATUS 60bit_multi_target PARTIAL_NO_CLAIM (at most 8 helpers, i.e. at most 15 i
+OK   slice_004 INSTANCE has exactly one threads= field
+OK   slice_004 INSTANCE identical to plan.out.txt (apart from threads=)
+OK   slice_004 LEVELS identical to plan.out.txt
+OK   slice_004 instance id the same in INSTANCE/STATUS/RESULT
+OK   slice_004 LEVELS last 'states' number equals N
+OK   slice_004 INSTANCE NH=8 as expected
+OK   slice_004 TWOHELPER line present exactly when two_helper=1
+OK   slice_004 PHASE2 full_hits=0 : full_hits=0
+OK   slice_004 PHASE2 (early, case1, case2, case3) all 0
+OK   slice_004 COUNTERS all values are integers
+OK   slice_004 COUNTERS four full_* counters are 0 : full_early=0 full_case1=0 full_case2=0 full_case3=0
+OK   slice_004 COUNTERS hits_path* are 0
+OK   slice_004 COUNTERS agree with PHASE2/DEPTHS/TWOHELPER on shared keys
+OK   slice_004 COUNTERS has the same keys as slice_000
+INFO slice_004 collapsed+not_collapsed=834344 processed=834344
+OK   slice_004.err.txt has no FAIL/STOP line
+OK   slice_004.meta.json rc is 0 : rc=0
+OK   ranges chain from 0 to N without gap or overlap : chain reached 4171716 of 4171716
+OK   summed processed equals N : sum=4171716 N=4171716
+OK   plan.err.txt has no FAIL/STOP line
+OK   MERGED.txt last line is 'MERGED RESULT: EXCLUDED' : MERGED RESULT: EXCLUDED
+OK   MERGED.txt TOTALS equal my own sums
+SUMS last_helper_calls=2271 dead_by_groups=0 unforced=0 candidates=18192 one_step_ok=0 partial_hits=0 k1_case1=1311 k1_case2=960 k1_case3=0 full_early=0 full_case1=0 full_case2=0 full_case3=0 collapsed=4171707 not_collapsed=9 path1_tried=960 path2a_tried=0 path2b_candidates=64382100 path2b_alpha_tried=0 path2b_beta_tried=6 hits_path1=0 hits_path2a=0 hits_path2b_alpha=0 hits_path2b_beta=0 prelast_states_with_hit=0 depth7_generated=1311 depth7_skipped=0
+SUM_PROCESSED 4171716 of N=4171716 in 5 slices, fingerprint 12901629084766335513
+INDEPENDENT VERDICT: EXCLUDED_JUSTIFIED

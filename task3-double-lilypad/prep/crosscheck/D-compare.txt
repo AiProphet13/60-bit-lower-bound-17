@@ -1,0 +1,28 @@
+verdict                                                                  EXCLUDED           EXCLUDED  equal
+children generated at depth 6 (run A: level construction)                17918490           17918490  equal
+children pruned by growth at depth 6                                     10039308           10039308  equal
+candidates                                                                  28344              28344  equal
+collapsed                                                                       0                  0  equal
+dead_by_groups                                                           90998652           90998652  equal
+depth7_generated                                                        664535592          664535592  equal
+depth7_skipped                                                          573533403          573533403  equal
+full_case3                                                                      0                  0  equal
+hits_path1                                                                      0                  0  equal
+hits_path2a                                                                     0                  0  equal
+hits_path2b_alpha                                                               0                  0  equal
+hits_path2b_beta                                                                0                  0  equal
+k1_case3                                                                 90998652           90998652  equal
+last_helper_calls                                                        91002189           91002189  equal
+not_collapsed                                                                   0                  0  equal
+one_step_ok                                                                     0                  0  equal
+partial_hits                                                                    0                  0  equal
+path1_tried                                                                     0                  0  equal
+path2a_tried                                                                    0                  0  equal
+path2b_alpha_tried                                                              0                  0  equal
+path2b_beta_tried                                                               0                  0  equal
+path2b_candidates                                                               0                  0  equal
+prelast_states_with_hit                                                         0                  0  equal
+unforced                                                                        0                  0  equal
+k1_case1 + k1_case2                                                          3537               3537  equal
+full_case1 + full_case2                                                         0                  0  equal
+WEIGHTED CROSS-CHECK: PASS (27 quantities compared, 0 different)

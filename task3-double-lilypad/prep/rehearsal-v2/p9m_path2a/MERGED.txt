@@ -1,0 +1,8 @@
+MERGE of 6 slices, solver args: --file <task3-double-lilypad>/controls16/p9m_path2a.txt --dd 6 --prune nonsquare --require-strong --two-helper --threads 6
+INSTANCE p9m_path2a NH=9 lim=1000000000000000000 starts=[3 5] targets=[998000000992 998000001000 998000001002 998001999000 998001999025 997002999000000125 997002999000999978] group_masks=[96 24 7] prune=nonsquare G=998500376 high_conditions=hold Gns=999001 nonsquare=strong two_helper=1 pairs=8 bound_filter=1 dd=6 all=0
+LEVELS states: 1 8 70 845 14097 311629 8649814 | with_hits: 0 0 0 0 0 0 4 | pruned_by_growth: 364767 | full_before_terminals: 0 | large_sets: 4 | generated: 0 8 98 1362 25115 606626 18532359 | pruned_at: 0 0 0 0 0 0 364767
+TOTALS candidates=8822276 collapsed=397312339 dead_by_groups=1022814 depth7_generated=686423283 depth7_skipped=289108925 depth8_generated=278406 depth8_skipped=0 full_case1=0 full_case2=0 full_case3=0 full_early=0 hits_path1=0 hits_path2a=0 hits_path2b_alpha=0 hits_path2b_beta=0 k1_case1=90802 k1_case2=101799 k1_case3=1042527 last_helper_calls=1235128 not_collapsed=2019 one_step_ok=827 partial_hits=514 path1_tried=156271 path2a_tried=800451 path2b_alpha_tried=0 path2b_beta_tried=6555088 path2b_candidates=7459818939 prelast_states_with_hit=0 terminals=8649814 unforced=1
+terminal sets: 8649814 of 8649814 processed, in 6 slices without gap or overlap, fingerprint 6852345607658071769 in every slice
+solver program sha256 c9afb015bf3076e9d580b377db65b4cb7282ac84f429839e270523af3207b3aa (the same for the plan and every slice)
+wall time of the slices: 2342 s (39.0 min); largest peak memory: 1.86 GiB
+MERGED RESULT: EXCLUDED

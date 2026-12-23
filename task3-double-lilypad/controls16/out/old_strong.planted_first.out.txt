@@ -1,0 +1,104 @@
+INSTANCE plant_case1 NH=8 lim=1000000000000000000 starts=[3 5] targets=[17179869184 17179869187 17179869192 4503599627370496 18014398509481989 288230376151711747 288230376151711749] group_masks=[96 24 7] prune=strong G=536870913 high_conditions=hold Gns=0 nonsquare=not_used two_helper=1 pairs=8 bound_filter=1 dd=6 threads=6 all=0
+LEVELS states: 1 8 70 845 14097 311385 6834862 | with_hits: 0 0 0 0 0 10 1566 | pruned_by_growth: 4814382 | full_before_terminals: 0 | large_sets: 1574 | generated: 0 8 98 1362 25115 606626 18525640 | pruned_at: 0 0 0 0 0 1039 4813343
+TERMINALS total=6834862 processed=2069121 with_hits=1566 range=0-6834862 fingerprint=12878320686185816702
+PHASE2 expansions=98244 skipped_by_threshold=0 k1_case1=0 k1_case2=14951 k1_case3=290841 last_helper_calls=305792 dead_by_groups=286040 unforced=0 candidates=465604 one_step_ok=1590 partial_hits=1580 full_hits=1 (early 0, case1 0, case2 1, case3 0)
+DEPTHS depth7_generated=98244 depth7_skipped=0 prelast_states_with_hit=1 terminals_with_hit=1
+TWOHELPER collapsed=2067939 not_collapsed=1182 path1_tried=45925 path2a_tried=161623 path2b_candidates=10097351 path2b_alpha_tried=0 path2b_beta_tried=324350 hits_path1=0 hits_path2a=0 hits_path2b_alpha=0 hits_path2b_beta=0
+COUNTERS last_helper_calls=305792 dead_by_groups=286040 unforced=0 candidates=465604 one_step_ok=1590 partial_hits=1580 k1_case1=0 k1_case2=14951 k1_case3=290841 full_early=0 full_case1=0 full_case2=1 full_case3=0 collapsed=2067939 not_collapsed=1182 path1_tried=45925 path2a_tried=161623 path2b_candidates=10097351 path2b_alpha_tried=0 path2b_beta_tried=324350 hits_path1=0 hits_path2a=0 hits_path2b_alpha=0 hits_path2b_beta=0 prelast_states_with_hit=1 depth7_generated=98244 depth7_skipped=0
+WITNESS case=2 helpers=8 : 8 16 64 512 262144 134217728 18014398509481984 288230376151711744
+PROGRAM (15 instructions, 8 helpers)
+  1: 8 = 3 + 5   [helper]
+  2: 16 = 8 + 8   [helper]
+  3: 64 = 8 * 8   [helper]
+  4: 512 = 8 * 64   [helper]
+  5: 262144 = 512 * 512   [helper]
+  6: 134217728 = 512 * 262144   [helper]
+  7: 18014398509481984 = 134217728 * 134217728   [helper]
+  8: 18014398509481989 = 5 + 18014398509481984   [target]
+  9: 288230376151711744 = 16 * 18014398509481984   [helper]
+  10: 4503599627370496 = 288230376151711744 / 64   [target]
+  11: 17179869184 = 4503599627370496 / 262144   [target]
+  12: 17179869187 = 3 + 17179869184   [target]
+  13: 17179869192 = 5 + 17179869187   [target]
+  14: 288230376151711747 = 3 + 288230376151711744   [target]
+  15: 288230376151711749 = 5 + 288230376151711744   [target]
+STATUS plant_case1 HIT (at most 8 helpers, i.e. at most 15 instructions) seconds=14.6625
+RESULT plant_case1 HIT
+INSTANCE plant_case2 NH=8 lim=1000000000000000000 starts=[3 5] targets=[25769803776 25769803781 25769803784 6755399441055744 6755399441055749 432345564227567619 720575940379279360] group_masks=[96 24 7] prune=strong G=657529897 high_conditions=hold Gns=0 nonsquare=not_used two_helper=1 pairs=9 bound_filter=1 dd=6 threads=6 all=0
+LEVELS states: 1 8 70 845 14097 311385 6761815 | with_hits: 0 0 0 0 0 0 161 | pruned_by_growth: 4967839 | full_before_terminals: 0 | large_sets: 161 | generated: 0 8 98 1362 25115 606626 18525108 | pruned_at: 0 0 0 0 0 1039 4966800
+TERMINALS total=6761815 processed=2509989 with_hits=161 range=0-6761815 fingerprint=16454429083101547430
+PHASE2 expansions=222427 skipped_by_threshold=0 k1_case1=0 k1_case2=9278 k1_case3=588494 last_helper_calls=597772 dead_by_groups=542659 unforced=12 candidates=1025148 one_step_ok=9529 partial_hits=7924 full_hits=1 (early 0, case1 0, case2 1, case3 0)
+DEPTHS depth7_generated=222427 depth7_skipped=0 prelast_states_with_hit=1 terminals_with_hit=1
+TWOHELPER collapsed=2507366 not_collapsed=2623 path1_tried=70648 path2a_tried=304697 path2b_candidates=12766733 path2b_alpha_tried=0 path2b_beta_tried=612367 hits_path1=1 hits_path2a=0 hits_path2b_alpha=0 hits_path2b_beta=0
+COUNTERS last_helper_calls=597772 dead_by_groups=542659 unforced=12 candidates=1025148 one_step_ok=9529 partial_hits=7924 k1_case1=0 k1_case2=9278 k1_case3=588494 full_early=0 full_case1=0 full_case2=1 full_case3=0 collapsed=2507366 not_collapsed=2623 path1_tried=70648 path2a_tried=304697 path2b_candidates=12766733 path2b_alpha_tried=0 path2b_beta_tried=612367 hits_path1=1 hits_path2a=0 hits_path2b_alpha=0 hits_path2b_beta=0 prelast_states_with_hit=1 depth7_generated=222427 depth7_skipped=0
+WITNESS case=2 helpers=8 : 8 64 320 4096 16777216 134217728 2251799813685248 432345564227567616
+PROGRAM (15 instructions, 8 helpers)
+  1: 8 = 3 + 5   [helper]
+  2: 64 = 8 * 8   [helper]
+  3: 320 = 5 * 64   [helper]
+  4: 4096 = 64 * 64   [helper]
+  5: 16777216 = 4096 * 4096   [helper]
+  6: 134217728 = 8 * 16777216   [helper]
+  7: 2251799813685248 = 16777216 * 134217728   [helper]
+  8: 6755399441055744 = 3 * 2251799813685248   [target]
+  9: 6755399441055749 = 5 + 6755399441055744   [target]
+  10: 720575940379279360 = 320 * 2251799813685248   [target]
+  11: 432345564227567616 = 64 * 6755399441055744   [helper]
+  12: 25769803776 = 432345564227567616 / 16777216   [target]
+  13: 25769803781 = 5 + 25769803776   [target]
+  14: 25769803784 = 3 + 25769803781   [target]
+  15: 432345564227567619 = 3 + 432345564227567616   [target]
+STATUS plant_case2 HIT (at most 8 helpers, i.e. at most 15 instructions) seconds=16.0307
+RESULT plant_case2 HIT
+INSTANCE plant_case3 NH=8 lim=1000000000000000000 starts=[3 5] targets=[17179869184 17179869187 17179869192 4503599627370496 4503599627370501 288230376151711747 288230376151711749] group_masks=[96 24 7] prune=strong G=536870913 high_conditions=hold Gns=0 nonsquare=not_used two_helper=1 pairs=8 bound_filter=1 dd=6 threads=6 all=0
+LEVELS states: 1 8 70 845 14097 311385 6834897 | with_hits: 0 0 0 0 0 10 1594 | pruned_by_growth: 4814382 | full_before_terminals: 0 | large_sets: 1604 | generated: 0 8 98 1362 25115 606626 18525675 | pruned_at: 0 0 0 0 0 1039 4813343
+TERMINALS total=6834897 processed=4611 with_hits=1594 range=0-6834897 fingerprint=18321658299378418107
+PHASE2 expansions=45 skipped_by_threshold=0 k1_case1=0 k1_case2=17 k1_case3=440 last_helper_calls=457 dead_by_groups=440 unforced=0 candidates=237 one_step_ok=1 partial_hits=1 full_hits=1 (early 0, case1 0, case2 1, case3 0)
+DEPTHS depth7_generated=45 depth7_skipped=0 prelast_states_with_hit=1 terminals_with_hit=1
+TWOHELPER collapsed=4610 not_collapsed=1 path1_tried=94 path2a_tried=318 path2b_candidates=8165 path2b_alpha_tried=0 path2b_beta_tried=654 hits_path1=0 hits_path2a=0 hits_path2b_alpha=0 hits_path2b_beta=0
+COUNTERS last_helper_calls=457 dead_by_groups=440 unforced=0 candidates=237 one_step_ok=1 partial_hits=1 k1_case1=0 k1_case2=17 k1_case3=440 full_early=0 full_case1=0 full_case2=1 full_case3=0 collapsed=4610 not_collapsed=1 path1_tried=94 path2a_tried=318 path2b_candidates=8165 path2b_alpha_tried=0 path2b_beta_tried=654 hits_path1=0 hits_path2a=0 hits_path2b_alpha=0 hits_path2b_beta=0 prelast_states_with_hit=1 depth7_generated=45 depth7_skipped=0
+WITNESS case=2 helpers=8 : 1 2 8 64 512 131072 262144 288230376151711744
+PROGRAM (15 instructions, 8 helpers)
+  1: 1 = 3 / 3   [helper]
+  2: 2 = 1 + 1   [helper]
+  3: 8 = 3 + 5   [helper]
+  4: 64 = 8 * 8   [helper]
+  5: 512 = 8 * 64   [helper]
+  6: 262144 = 512 * 512   [helper]
+  7: 131072 = 262144 / 2   [helper]
+  8: 17179869184 = 131072 * 131072   [target]
+  9: 17179869187 = 3 + 17179869184   [target]
+  10: 17179869192 = 5 + 17179869187   [target]
+  11: 4503599627370496 = 262144 * 17179869184   [target]
+  12: 4503599627370501 = 5 + 4503599627370496   [target]
+  13: 288230376151711744 = 64 * 4503599627370496   [helper]
+  14: 288230376151711747 = 3 + 288230376151711744   [target]
+  15: 288230376151711749 = 2 + 288230376151711747   [target]
+STATUS plant_case3 HIT (at most 8 helpers, i.e. at most 15 instructions) seconds=12.081
+RESULT plant_case3 HIT
+INSTANCE alt_case3 NH=8 lim=1000000000000000000 starts=[3 5] targets=[17179869184 17179869187 17179869192 4503599627370496 4503599627370502 288230376151711747 288230376151711749] group_masks=[96 24 7] prune=strong G=536870913 high_conditions=hold Gns=0 nonsquare=not_used two_helper=1 pairs=7 bound_filter=1 dd=6 threads=6 all=0
+LEVELS states: 1 8 70 845 14097 311385 6834862 | with_hits: 0 0 0 0 0 10 1559 | pruned_by_growth: 4814382 | full_before_terminals: 0 | large_sets: 1567 | generated: 0 8 98 1362 25115 606626 18525640 | pruned_at: 0 0 0 0 0 1039 4813343
+TERMINALS total=6834862 processed=308171 with_hits=1559 range=0-6834862 fingerprint=11686390176912510468
+PHASE2 expansions=9946 skipped_by_threshold=0 k1_case1=0 k1_case2=1827 k1_case3=29927 last_helper_calls=31754 dead_by_groups=29411 unforced=0 candidates=55412 one_step_ok=174 partial_hits=174 full_hits=1 (early 0, case1 0, case2 1, case3 0)
+DEPTHS depth7_generated=9946 depth7_skipped=0 prelast_states_with_hit=1 terminals_with_hit=1
+TWOHELPER collapsed=308038 not_collapsed=133 path1_tried=5369 path2a_tried=16439 path2b_candidates=1360247 path2b_alpha_tried=0 path2b_beta_tried=36086 hits_path1=0 hits_path2a=0 hits_path2b_alpha=0 hits_path2b_beta=0
+COUNTERS last_helper_calls=31754 dead_by_groups=29411 unforced=0 candidates=55412 one_step_ok=174 partial_hits=174 k1_case1=0 k1_case2=1827 k1_case3=29927 full_early=0 full_case1=0 full_case2=1 full_case3=0 collapsed=308038 not_collapsed=133 path1_tried=5369 path2a_tried=16439 path2b_candidates=1360247 path2b_alpha_tried=0 path2b_beta_tried=36086 hits_path1=0 hits_path2a=0 hits_path2b_alpha=0 hits_path2b_beta=0 prelast_states_with_hit=1 depth7_generated=9946 depth7_skipped=0
+WITNESS case=2 helpers=8 : 2 6 8 64 4096 131072 262144 288230376151711744
+PROGRAM (15 instructions, 8 helpers)
+  1: 2 = 5 - 3   [helper]
+  2: 6 = 2 * 3   [helper]
+  3: 8 = 2 + 6   [helper]
+  4: 64 = 8 * 8   [helper]
+  5: 4096 = 64 * 64   [helper]
+  6: 262144 = 64 * 4096   [helper]
+  7: 131072 = 262144 / 2   [helper]
+  8: 17179869184 = 131072 * 131072   [target]
+  9: 17179869187 = 3 + 17179869184   [target]
+  10: 17179869192 = 5 + 17179869187   [target]
+  11: 4503599627370496 = 262144 * 17179869184   [target]
+  12: 4503599627370502 = 6 + 4503599627370496   [target]
+  13: 288230376151711744 = 64 * 4503599627370496   [helper]
+  14: 288230376151711747 = 3 + 288230376151711744   [target]
+  15: 288230376151711749 = 2 + 288230376151711747   [target]
+STATUS alt_case3 HIT (at most 8 helpers, i.e. at most 15 instructions) seconds=12.0368
+RESULT alt_case3 HIT

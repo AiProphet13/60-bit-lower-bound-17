@@ -1,0 +1,2 @@
+MERGE of 6 slices, solver args: --file <task3-double-lilypad>/controls16/p9_path2a.txt --dd 6 --prune nonsquare --require-strong --two-helper --threads 6
+MERGED RESULT: HIT (see slice_000.out.txt for the witness program)

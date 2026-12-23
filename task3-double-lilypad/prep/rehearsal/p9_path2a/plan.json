@@ -1,0 +1,1 @@
+{"total": 8649814, "fingerprint": 16076711243640111696, "nslices": 6, "solver_args": ["--file", "<task3-double-lilypad>/controls16/p9_path2a.txt", "--dd", "6", "--prune", "nonsquare", "--require-strong", "--two-helper", "--threads", "6"], "level_building_s": 15.8}
