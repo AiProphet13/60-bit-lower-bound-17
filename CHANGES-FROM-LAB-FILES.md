@@ -62,7 +62,7 @@ Not edited, on purpose: statements that are inaccurate but historical are listed
 | `task1/difftest/mutcheck.py` | scrub R3 | 2f932b37656ad5776105abd33029ff2435fa260bac11bd8ad513afd7bd7e50bd | 84126f34205349d1ab7c656644ffbc9d416eb2a7f118564716cba3cec3264e7d |
 | `task1/oracle/README.txt` | wording: internal folder name; wording: this PC | b94c8f5c698f97199d2ad3e274e6973afd75316ed09c4ad4eb564e56e69990aa | 34d7674ba4e95336a27b95892e82d9022487852b006455e342806f0935b6528b |
 | `task2/run_full.log` | scrub R4 | 6efdd8c59178529ea49dd34fdbc863237b314b9ef664f9cf64a0912d5d5ab0d3 | e21fd99bec6fbca2e73d04b0fa17086c0f1fa88494baa3399d81e667187640cb |
-| `task3-double-lilypad/LEMMAS-V3.md` | wording: first person; wording: reference | 62f34184b32fd1e9527cc1233ba24238f9da7adeaf34b2a3c4b8f17a1ad719aa | e4cb795bdcc6a8089548efa566b04bb649e34a17280707fec7d328d59d09e7b7 |
+| `task3-double-lilypad/LEMMAS-V3.md` | wording: first person; wording: reference; title line updated on 2026-12-25 (see section 7) | 62f34184b32fd1e9527cc1233ba24238f9da7adeaf34b2a3c4b8f17a1ad719aa | 26dde1575fd09088e4204c9025a71592a327861b18db30cef91782b29647c7ef |
 | `task3-double-lilypad/PREP-REPORT.md` | wording: lab-only authorisation sentence; wording: lab-state sentence | e0de8b0d3322cd170af39faf21f09ce99b93888e6fb7634fb06bd040237b0e78 | f2a7b81b102a7a50976d4f2cda14bd3a91c5c1e48427efaf37bf156ee4e7f110 |
 | `task3-double-lilypad/RESULT-16.md` | wording: lab-state sentence; wording: 'independent'; wording: a parenthetical about the S1 bound was wrong and is corrected; wording: hand-over folder; wording: order of events made clear; wording: how to repeat (package layout) | ac6259efa0610b773162d89b211f9fbf400fdd6cc86e3fddcc45c3cd36560a29 | 99fe48698d730e5e1e538613260173ea053144518d06408c0d5e508c41a49768 |
 | `task3-double-lilypad/REVIEW-V3.md` | wording: hand-over copies; wording: privacy statement scope; wording: hand-over files | d7b1f5c508761bd8b9c1a371781a6790d80d696d45e2cfe1e5cbaa3e071ea3ba | f432f9911450065bc9d9670c300973b9022cfbc8709c9c329ac2c5b0977dec2f |
@@ -90,3 +90,9 @@ Not edited, on purpose: statements that are inaccurate but historical are listed
 | `task3-double-lilypad/prep/rehearsal/p9m_path2a/MERGED.txt` | scrub R1 | 8e9011864f8d94bb455bca7351a6267b13a8b35a7c3aeef4761977890b421c24 | 3e25ad1d41b125798890c6bf2dd1e93029d00f88242380581da5fddfba481801 |
 | `task3-double-lilypad/prep/rehearsal/p9m_path2a/plan.json` | scrub R1 | e10b36100c0279aa96dc0b6cfc3a4616ef93be6006fc5b7ec8d51c9419c140ef | 8f79e42a35e39d557243099d418dd03909cfd25d8e54c3bc1e99b9b9d294a0b8 |
 | `task3-double-lilypad/run_16.py` | wording: lab-only sentence in a comment; wording: made accurate | 6955188026653dc2623db53e7862ea8604b0f752850b3cf3635ecb278d4eb8f7 | 914bb97b7c8b64d2cd1345a29b576f1bdd6454d690162e5bc17dda56b98fc21b |
+
+## 7. Added on 2026-12-25 (second release)
+
+* New folder `lean-s1-s2/`: Lean 4 proofs of the rules S1 and S2, of the last-helper filter L3, of one direction of L1 and of the step from the 6-register puzzle, with a page that puts every statement beside the text and one check script.
+* `README.md`, the title line of `task3-double-lilypad/LEMMAS-V3.md` and this page were updated to say so, and `MANIFEST.sha256` was written anew.
+* Nothing else was touched: no program, no output file and no number in a result file. The other lab texts still say that nothing is machine-checked; see "Known slips in the lab texts" in `README.md`.

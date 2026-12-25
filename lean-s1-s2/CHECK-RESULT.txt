@@ -1,0 +1,33 @@
+PASS  DoubleLilyPad.lean is the file whose statements were compared with the text (sha256 7574cf5641f528ea...)
+PASS  no text string and none of the listed words that could hide a gap in the Lean file
+PASS  Lean accepts the whole file (exit code 0, no error, no warning)
+PASS  22 final theorems, all of them rest on nothing beyond Classical.choice, Quot.sound, propext
+        S1_weak                Classical.choice, Quot.sound, propext
+        S1_strong              Classical.choice, Quot.sound, propext
+        S2_only_if             Classical.choice, Quot.sound, propext
+        S2_if                  Classical.choice, Quot.sound, propext
+        S2                     Classical.choice, Quot.sound, propext
+        S2_program             Classical.choice, Quot.sound, propext
+        completion_iff_reach   no axioms
+        last_helper_exact      Classical.choice, Quot.sound, propext
+        reach_of_program       Classical.choice, Quot.sound, propext
+        reach_of_program_closed Classical.choice, Quot.sound, propext
+        target_count           Classical.choice, Quot.sound, propext
+        prog_of_machine        Classical.choice, Quot.sound, propext
+        bound_17_from_search   Classical.choice, Quot.sound, propext
+        S1_60                  Classical.choice, Quot.sound, propext
+        thresholds_60          Classical.choice, Quot.sound, propext
+        mem_closeL             Classical.choice, Quot.sound, propext
+        mem_nextL              Classical.choice, Quot.sound, propext
+        reachB_iff             Classical.choice, Quot.sound, propext
+        S2_example_yes         Classical.choice, Quot.sound, propext
+        S2_example_no          Classical.choice, Quot.sound, propext
+        S1_example_sharp       Classical.choice, Quot.sound, propext
+        S1_needs_C4            Classical.choice, Quot.sound, propext
+PASS  control: a planted false statement is refused (exit code 1)
+PASS  control: a planted gap shows up in the list of axioms (sorryAx)
+PASS  second kernel (con-ron): the final theorems and all they use are accepted (2208 declarations)
+PASS  control: with 660562 changed to 660563 the second kernel refuses (exit code 1)
+PASS  60 small cases: close, next and reachable are the same in Lean and in Python (26 reachable, 34 not)
+PASS  6000 random cases with all conditions of S2: the paths and plain search agree (4098 with a completion, 1902 without)
+RESULT: PASS

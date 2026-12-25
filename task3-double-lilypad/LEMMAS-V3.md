@@ -1,4 +1,4 @@
-# Two further lemmas for the helper search (2026-12-23, lab; text proofs by the builder, attacked by brute force on small instances: see the last section; not machine-checked)
+# Two further lemmas for the helper search (2026-12-23, lab; text proofs by the builder, attacked by brute force on small instances: see the last section; since 2026-12-25 both lemmas are also proved in Lean 4: `../lean-s1-s2/`)
 
 They come from another AI's proposal; the statements and proofs below were re-derived by the AI session that wrote the solver. Same setting and notation as `../task1/PROOF-SKETCH.md`: start values S (all >= 2), limit lim, distinct targets T (none in S); an instruction computes a NEW value v = a op b (op in +, -, *, exact division, 1 <= v <= lim) from available values; target instructions are free, others are helpers; close(K) adds every target computable in one instruction until nothing changes; next(K) = all new non-target values one instruction from K; M(K) = largest value. Canonical form: helpers h1, h2, ... with h_i in next(K_{i-1}), K_i = close(K_{i-1} + h_i).
 
