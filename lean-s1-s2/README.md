@@ -29,8 +29,9 @@ Lean has also checked the steps that tie the rules to the real puzzle:
 ## What is still not proved
 
 * **The search itself.** "9 helper steps are not enough" is the result of one C++ program. Lean did
-  not check that program and did not repeat its run. So the bound 17 as a whole is still a
-  computer-assisted claim, not a finished proof.
+  not check that program and did not repeat its run. So for the C++ program the bound 17 as a whole
+  is a computer-assisted claim, not a finished proof. **Since 2026-12-26 there is another search that
+  Lean did check and run:** https://github.com/AiProphet13/at_least_17. The C++ program is still not checked.
 * **That the program applies the rules correctly**, tries every case on every level and merges equal
   sets without loss. This was checked by reading and by the tests of the search, not in Lean. Lean
   proves the rules one by one; no theorem joins them into "the search was complete".

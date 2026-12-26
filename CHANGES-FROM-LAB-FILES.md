@@ -96,3 +96,9 @@ Not edited, on purpose: statements that are inaccurate but historical are listed
 * New folder `lean-s1-s2/`: Lean 4 proofs of the rules S1 and S2, of the last-helper filter L3, of one direction of L1 and of the step from the 6-register puzzle, with a page that puts every statement beside the text and one check script.
 * `README.md`, the title line of `task3-double-lilypad/LEMMAS-V3.md` and this page were updated to say so, and `MANIFEST.sha256` was written anew.
 * Nothing else was touched: no program, no output file and no number in a result file. The other lab texts still say that nothing is machine-checked; see "Known slips in the lab texts" in `README.md`.
+
+## 8. Changed on 2026-12-26 (third release)
+
+* The search was written again in Lean 4, proved to skip nothing and run inside Lean. It has its own repository: https://github.com/AiProphet13/at_least_17.
+* `README.md`, `lean-s1-s2/README.md` and `lean-s1-s2/STATEMENTS-VS-TEXT.md` say so now, this page has this section, and `MANIFEST.sha256` was written anew.
+* Nothing else was touched: no program, no proof, no output file and no number in a result file.

@@ -111,7 +111,8 @@ always so here.
 ## What is NOT in the Lean file
 
 * The word "if" in the last line. That no such sequence exists is what the C++ search program
-  reports after its run. Lean did not check that program and did not repeat its search. The proof of
+  reports after its run. Lean did not check that program and did not repeat its search.
+  (Since 2026-12-26 another search, proved and run in Lean, closes this "if": https://github.com/AiProphet13/at_least_17.) The proof of
   `bound_17_from_search` uses neither S1 nor S2; they are what the program relies on when it searches.
 * L2 of the text (every helper of every level is tried, equal sets are merged without loss).
 * L4 of the text, the older growth bound. The `main` run of the search does not use it.
